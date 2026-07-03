@@ -1,0 +1,80 @@
+{
+  "domain": {
+    "id": "D-MTH-003-SEQUENCES",
+    "name": "Barisan, Deret, dan Matematika Keuangan",
+    "subject": "MTH",
+    "version": "1.0"
+  },
+
+  "topics": [
+    {
+      "id": "T01-01-MW11",
+      "name": "Barisan Aritmetika",
+      "prerequisites": []
+    },
+
+    {
+      "id": "T01-02-MW11",
+      "name": "Barisan Geometri",
+      "prerequisites": []
+    },
+
+    {
+      "id": "T01-03-MW11",
+      "name": "Deret Aritmetika",
+      "prerequisites": [
+        {
+          "id": "T01-01-MW11",
+          "name": "Barisan Aritmetika",
+          "type": "required",
+          "reason": "Deret aritmetika merupakan penjumlahan suku-suku pada barisan aritmetika."
+        }
+      ]
+    },
+
+    {
+      "id": "T01-04-MW11",
+      "name": "Deret Geometri",
+      "prerequisites": [
+        {
+          "id": "T01-02-MW11",
+          "name": "Barisan Geometri",
+          "type": "required",
+          "reason": "Deret geometri merupakan penjumlahan suku-suku pada barisan geometri."
+        }
+      ]
+    },
+
+    {
+      "id": "T01-05-MW11",
+      "name": "Bunga Tunggal dan Majemuk",
+      "prerequisites": [
+        {
+          "id": "T01-04-MW11",
+          "name": "Deret Geometri",
+          "type": "required",
+          "reason": "Perhitungan bunga majemuk mengikuti pola pertumbuhan geometri sehingga konsep deret geometri diperlukan untuk memahami akumulasi nilai investasi atau pinjaman."
+        }
+      ]
+    },
+
+    {
+      "id": "T01-06-MW11",
+      "name": "Investasi dan Anuitas",
+      "prerequisites": [
+        {
+          "id": "T01-04-MW11",
+          "name": "Deret Geometri",
+          "type": "required",
+          "reason": "Rumus anuitas dan nilai sekarang/nilai masa depan diturunkan dari konsep deret geometri."
+        },
+        {
+          "id": "T01-05-MW11",
+          "name": "Bunga Tunggal dan Majemuk",
+          "type": "required",
+          "reason": "Pemodelan investasi dan pinjaman memerlukan pemahaman mengenai mekanisme bunga sebelum menerapkan konsep anuitas."
+        }
+      ]
+    }
+  ]
+}

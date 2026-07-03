@@ -1,0 +1,97 @@
+{
+  "subject": "MTH",
+
+  "domains": [
+
+    {
+      "graph_id": "G-MTH-001-FOUNDATIONS",
+
+      "depends_on": []
+    },
+
+    {
+      "graph_id": "G-MTH-002-FUNCTIONS",
+
+      "depends_on": [
+        "G-MTH-001-FOUNDATIONS"
+      ]
+    },
+
+    {
+      "graph_id": "G-MTH-003-SEQUENCES",
+
+      "depends_on": [
+        "G-MTH-002-FUNCTIONS"
+      ]
+    },
+
+    {
+      "graph_id": "G-MTH-004-TRIGONOMETRY",
+
+      "depends_on": [
+        "G-MTH-002-FUNCTIONS"
+      ]
+    },
+
+    {
+      "graph_id": "G-MTH-005-GEOMETRY",
+
+      "depends_on": [
+        "G-MTH-001-FOUNDATIONS"
+      ]
+    },
+
+    {
+      "graph_id": "G-MTH-006-VECTORS",
+
+      "depends_on": [
+        "G-MTH-001-FOUNDATIONS",
+        "G-MTH-005-GEOMETRY"
+      ]
+    },
+
+    {
+      "graph_id": "G-MTH-007-MATRICES",
+
+      "depends_on": [
+        "G-MTH-001-FOUNDATIONS"
+      ]
+    },
+
+    {
+      "graph_id": "G-MTH-008-POLYNOMIALS",
+
+      "depends_on": [
+        "G-MTH-001-FOUNDATIONS",
+        "G-MTH-002-FUNCTIONS"
+      ]
+    },
+
+    {
+      "graph_id": "G-MTH-009-PROBABILITY",
+
+      "depends_on": [
+        "G-MTH-001-FOUNDATIONS"
+      ]
+    },
+
+    {
+      "graph_id": "G-MTH-010-STATISTICS",
+
+      "depends_on": [
+        "G-MTH-001-FOUNDATIONS"
+      ]
+    },
+
+    {
+      "graph_id": "G-MTH-011-CALCULUS",
+
+      "depends_on": [
+        "G-MTH-002-FUNCTIONS",
+        "G-MTH-004-TRIGONOMETRY",
+        "G-MTH-008-POLYNOMIALS"
+      ]
+    }
+
+  ]
+}

@@ -32,9 +32,9 @@ export const aboutData = {
 export const aboutTextData = {
   heading: "A Bit More About Me",
   paragraphs: [
-    "My journey into electrical engineering started with a simple question: why do thinga work the way they do? That curiosity led me to build robots before I fully understood the theory behind them — and that experience shaped my entire teaching philosophy.",
-    "Outside the lab, I explore free yummy knowledge. I believe the best way to understand something complex is to mimic, modify, and recreate cool examples.",
-    "I'm currently open to opportunities in robotics education, IoT development, and curriculum consulting."
+    "I curate learning experiences for youths. Open for online tutoring in maths and english. ",
+    "Outside the lab, I explore free yummy knowledge. I believe the best way to understand something totaly new is to find a good mentor ( or some realy good self learning resources :> ).",
+    "I'm also currently open to opportunities in physical computing facilitation, kids programming facilitation, and papercraft creation."
   ],
   stats: [
     { value: "3+",  label: "Projects Built"  },

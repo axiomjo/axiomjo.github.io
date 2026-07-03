@@ -1,0 +1,33 @@
+body{
+    background:red;
+}
+
+#app{
+    display:grid;
+    gap:12px;
+    max-width:700px;
+}
+
+.topic-card{
+    padding:18px;
+    border-radius:14px;
+    border:1px solid #d9d9d9;
+    transition:.25s;
+}
+
+.topic-card.locked{
+    background:#ddd;
+}
+
+.topic-card.available{
+    background:linear-gradient(
+        135deg,
+        #4f8cff,
+        #8c6cff,
+        #d36cff
+    );
+}
+
+.topic-card.mastered{
+    background:#35c46a;
+}

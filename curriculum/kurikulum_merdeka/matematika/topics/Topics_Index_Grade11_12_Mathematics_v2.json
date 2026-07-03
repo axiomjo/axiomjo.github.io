@@ -1,0 +1,623 @@
+{
+  "metadata": {
+    "curriculum": "Kurikulum Merdeka Fase F",
+    "level": "Topics (Immutable Teaching Units)",
+    "source": [
+      "BSKAP No. 046/H/KR/2025",
+      "Panduan Guru Matematika SMA Kelas XI & XII",
+      "Panduan Guru Matematika Tingkat Lanjut SMA Kelas XI & XII"
+    ],
+    "note": "Topics are immutable teaching units mapped to government CP. Format: T[ORDER]-[SUBORDER]",
+    "extraction_date": "2025-07-03"
+  },
+  "matematika_wajib": {
+    "grade_11": {
+      "subject": "Matematika Wajib Kelas XI",
+      "topics": [
+        {
+          "id": "T01-01-MW11",
+          "name": "Barisan Aritmetika",
+          "maps_to_cp": "MW-F-11-6-1",
+          "description": "Memahami dan menerapkan konsep barisan aritmetika dalam pemecahan masalah"
+        },
+        {
+          "id": "T01-02-MW11",
+          "name": "Barisan Geometri",
+          "maps_to_cp": "MW-F-11-6-1",
+          "description": "Memahami dan menerapkan konsep barisan geometri dalam pemecahan masalah"
+        },
+        {
+          "id": "T01-03-MW11",
+          "name": "Deret Aritmetika",
+          "maps_to_cp": "MW-F-11-6-1",
+          "description": "Memahami dan menerapkan konsep deret aritmetika dalam pemecahan masalah"
+        },
+        {
+          "id": "T01-04-MW11",
+          "name": "Deret Geometri",
+          "maps_to_cp": "MW-F-11-6-1",
+          "description": "Memahami dan menerapkan konsep deret geometri dalam pemecahan masalah"
+        },
+        {
+          "id": "T01-05-MW11",
+          "name": "Bunga Tunggal dan Majemuk",
+          "maps_to_cp": "MW-F-11-6-1",
+          "description": "Menerapkan konsep bunga tunggal dan majemuk dalam masalah investasi dan pinjaman"
+        },
+        {
+          "id": "T01-06-MW11",
+          "name": "Investasi dan Anuitas",
+          "maps_to_cp": "MW-F-11-6-1",
+          "description": "Memodelkan pinjaman dan investasi dengan bunga majemuk dan anuitas"
+        },
+        {
+          "id": "T02-01-MW11",
+          "name": "Fungsi Komposisi Linear",
+          "maps_to_cp": "MW-F-11-6-2",
+          "description": "Menentukan dan menerapkan fungsi komposisi untuk fungsi linear dalam memodelkan situasi dunia nyata"
+        },
+        {
+          "id": "T02-02-MW11",
+          "name": "Fungsi Invers Linear",
+          "maps_to_cp": "MW-F-11-6-2",
+          "description": "Menentukan dan menerapkan fungsi invers untuk fungsi linear dalam memodelkan situasi dunia nyata"
+        },
+        {
+          "id": "T02-03-MW11",
+          "name": "Transformasi Fungsi Linear",
+          "maps_to_cp": "MW-F-11-6-2",
+          "description": "Menentukan transformasi fungsi (translasi, refleksi, dilatasi) untuk fungsi linear"
+        },
+        {
+          "id": "T02-04-MW11",
+          "name": "Fungsi Komposisi Kuadrat",
+          "maps_to_cp": "MW-F-11-6-2",
+          "description": "Menentukan dan menerapkan fungsi komposisi untuk fungsi kuadrat"
+        },
+        {
+          "id": "T02-05-MW11",
+          "name": "Fungsi Invers Kuadrat",
+          "maps_to_cp": "MW-F-11-6-2",
+          "description": "Menentukan dan menerapkan fungsi invers untuk fungsi kuadrat"
+        },
+        {
+          "id": "T02-06-MW11",
+          "name": "Transformasi Fungsi Kuadrat",
+          "maps_to_cp": "MW-F-11-6-2",
+          "description": "Menentukan transformasi fungsi untuk fungsi kuadrat"
+        },
+        {
+          "id": "T02-07-MW11",
+          "name": "Fungsi Komposisi Eksponensial",
+          "maps_to_cp": "MW-F-11-6-2",
+          "description": "Menentukan dan menerapkan fungsi komposisi untuk fungsi eksponensial"
+        },
+        {
+          "id": "T02-08-MW11",
+          "name": "Fungsi Invers Eksponensial",
+          "maps_to_cp": "MW-F-11-6-2",
+          "description": "Menentukan dan menerapkan fungsi invers untuk fungsi eksponensial"
+        },
+        {
+          "id": "T02-09-MW11",
+          "name": "Transformasi Fungsi Eksponensial",
+          "maps_to_cp": "MW-F-11-6-2",
+          "description": "Menentukan transformasi fungsi untuk fungsi eksponensial"
+        },
+        {
+          "id": "T03-01-MW11",
+          "name": "Unsur-Unsur Lingkaran",
+          "maps_to_cp": "MW-F-11-6-3",
+          "description": "Mengidentifikasi hubungan antara unsur-unsur lingkaran (sudut pusat, keliling, jari-jari, tali busur, dll)"
+        },
+        {
+          "id": "T03-02-MW11",
+          "name": "Sudut Pusat dan Sudut Keliling",
+          "maps_to_cp": "MW-F-11-6-3",
+          "description": "Menentukan besar sudut pusat dan sudut keliling lingkaran"
+        },
+        {
+          "id": "T03-03-MW11",
+          "name": "Sudut Luar dan Sudut Dalam",
+          "maps_to_cp": "MW-F-11-6-3",
+          "description": "Menentukan besar sudut luar dan sudut dalam lingkaran"
+        },
+        {
+          "id": "T03-04-MW11",
+          "name": "Aplikasi Teorema Lingkaran",
+          "maps_to_cp": "MW-F-11-6-3",
+          "description": "Menerapkan hubungan antara unsur-unsur lingkaran untuk menyelesaikan masalah"
+        },
+        {
+          "id": "T04-01-MW11",
+          "name": "Data Bivariat dan Asosiasi Variabel",
+          "maps_to_cp": "MW-F-11-6-4",
+          "description": "Melakukan penyelidikan statistika untuk mengidentifikasi asosiasi antara dua variabel"
+        },
+        {
+          "id": "T04-02-MW11",
+          "name": "Regresi Linear",
+          "maps_to_cp": "MW-F-11-6-4",
+          "description": "Memperkirakan model linear terbaik pada data numerikal dan menginterpretasi hasilnya"
+        },
+        {
+          "id": "T04-03-MW11",
+          "name": "Asosiasi vs Kausalitas",
+          "maps_to_cp": "MW-F-11-6-4",
+          "description": "Membedakan hubungan asosiasi dengan hubungan sebab-akibat"
+        },
+        {
+          "id": "T04-04-MW11",
+          "name": "Peluang Kejadian Majemuk",
+          "maps_to_cp": "MW-F-11-6-4",
+          "description": "Menjelaskan peluang dan menentukan frekuensi harapan dari kejadian majemuk"
+        },
+        {
+          "id": "T04-05-MW11",
+          "name": "Kejadian Saling Bebas dan Saling Lepas",
+          "maps_to_cp": "MW-F-11-6-4",
+          "description": "Menyelidiki konsep kejadian saling bebas dan saling lepas serta menentukan peluangnya"
+        },
+        {
+          "id": "T04-06-MW11",
+          "name": "Peluang Bersyarat",
+          "maps_to_cp": "MW-F-11-6-4",
+          "description": "Memahami konsep peluang bersyarat menggunakan konsep permutasi dan kombinasi"
+        }
+      ]
+    },
+    "grade_12": {
+      "subject": "Matematika Wajib Kelas XII",
+      "topics": [
+        {
+          "id": "T01-01-MW12",
+          "name": "Barisan Aritmetika",
+          "maps_to_cp": "MW-F-12-6-1",
+          "description": "Menggunakan konsep barisan aritmetika dalam penyelesaian permasalahan"
+        },
+        {
+          "id": "T01-02-MW12",
+          "name": "Barisan Geometri",
+          "maps_to_cp": "MW-F-12-6-1",
+          "description": "Menggunakan konsep barisan geometri dalam penyelesaian permasalahan"
+        },
+        {
+          "id": "T01-03-MW12",
+          "name": "Deret Aritmetika",
+          "maps_to_cp": "MW-F-12-6-1",
+          "description": "Menggunakan konsep deret aritmetika dalam penyelesaian permasalahan"
+        },
+        {
+          "id": "T01-04-MW12",
+          "name": "Deret Geometri",
+          "maps_to_cp": "MW-F-12-6-1",
+          "description": "Menggunakan konsep deret geometri dalam penyelesaian permasalahan"
+        },
+        {
+          "id": "T01-05-MW12",
+          "name": "Bunga Tunggal",
+          "maps_to_cp": "MW-F-12-6-1",
+          "description": "Menyelesaikan permasalahan bunga tunggal menggunakan konsep barisan dan deret"
+        },
+        {
+          "id": "T01-06-MW12",
+          "name": "Bunga Majemuk",
+          "maps_to_cp": "MW-F-12-6-1",
+          "description": "Menggunakan konsep suku bunga majemuk dalam penyelesaian permasalahan"
+        },
+        {
+          "id": "T01-07-MW12",
+          "name": "Pinjaman Bunga Majemuk",
+          "maps_to_cp": "MW-F-12-6-1",
+          "description": "Menggunakan konsep pinjaman bunga majemuk dalam penyelesaian permasalahan"
+        },
+        {
+          "id": "T01-08-MW12",
+          "name": "Anuitas",
+          "maps_to_cp": "MW-F-12-6-1",
+          "description": "Menggunakan konsep investasi anuitas dan pinjaman dengan anuitas"
+        },
+        {
+          "id": "T02-01-MW12",
+          "name": "Fungsi Invers Linear",
+          "maps_to_cp": "MW-F-12-6-2",
+          "description": "Menentukan fungsi invers untuk memodelkan situasi dunia nyata (fungsi linear)"
+        },
+        {
+          "id": "T02-02-MW12",
+          "name": "Fungsi Komposisi Linear",
+          "maps_to_cp": "MW-F-12-6-2",
+          "description": "Menentukan fungsi komposisi untuk memodelkan situasi dunia nyata (fungsi linear)"
+        },
+        {
+          "id": "T02-03-MW12",
+          "name": "Transformasi Fungsi Linear",
+          "maps_to_cp": "MW-F-12-6-2",
+          "description": "Menentukan transformasi fungsi untuk memodelkan situasi dunia nyata (fungsi linear)"
+        },
+        {
+          "id": "T02-04-MW12",
+          "name": "Fungsi Invers Kuadrat",
+          "maps_to_cp": "MW-F-12-6-2",
+          "description": "Menentukan fungsi invers untuk memodelkan situasi dunia nyata (fungsi kuadrat)"
+        },
+        {
+          "id": "T02-05-MW12",
+          "name": "Fungsi Komposisi Kuadrat",
+          "maps_to_cp": "MW-F-12-6-2",
+          "description": "Menentukan fungsi komposisi untuk memodelkan situasi dunia nyata (fungsi kuadrat)"
+        },
+        {
+          "id": "T02-06-MW12",
+          "name": "Transformasi Fungsi Kuadrat",
+          "maps_to_cp": "MW-F-12-6-2",
+          "description": "Menentukan transformasi fungsi untuk memodelkan situasi dunia nyata (fungsi kuadrat)"
+        },
+        {
+          "id": "T02-07-MW12",
+          "name": "Fungsi Invers Eksponensial",
+          "maps_to_cp": "MW-F-12-6-2",
+          "description": "Menentukan fungsi invers untuk memodelkan situasi dunia nyata (fungsi eksponensial)"
+        },
+        {
+          "id": "T02-08-MW12",
+          "name": "Fungsi Komposisi Eksponensial",
+          "maps_to_cp": "MW-F-12-6-2",
+          "description": "Menentukan fungsi komposisi untuk memodelkan situasi dunia nyata (fungsi eksponensial)"
+        },
+        {
+          "id": "T02-09-MW12",
+          "name": "Transformasi Fungsi Eksponensial",
+          "maps_to_cp": "MW-F-12-6-2",
+          "description": "Menentukan transformasi fungsi untuk memodelkan situasi dunia nyata (fungsi eksponensial)"
+        },
+        {
+          "id": "T03-01-MW12",
+          "name": "Persamaan Lingkaran",
+          "maps_to_cp": "MW-F-12-6-3",
+          "description": "Menentukan persamaan lingkaran dan mengidentifikasi sifat-sifatnya"
+        },
+        {
+          "id": "T03-02-MW12",
+          "name": "Panjang Busur dan Luas Juring",
+          "maps_to_cp": "MW-F-12-6-3",
+          "description": "Menentukan panjang busur dan luas juring lingkaran"
+        },
+        {
+          "id": "T03-03-MW12",
+          "name": "Garis Singgung Lingkaran",
+          "maps_to_cp": "MW-F-12-6-3",
+          "description": "Menentukan dan menerapkan hubungan garis singgung dengan lingkaran"
+        },
+        {
+          "id": "T04-01-MW12",
+          "name": "Penyelidikan Statistika Bivariat",
+          "maps_to_cp": "MW-F-12-6-4",
+          "description": "Melakukan proses penyelidikan statistika untuk hubungan asosiasi antara dua variabel"
+        },
+        {
+          "id": "T04-02-MW12",
+          "name": "Regresi Linear dan Korelasi",
+          "maps_to_cp": "MW-F-12-6-4",
+          "description": "Memperkirakan model linear terbaik pada data numerikal"
+        },
+        {
+          "id": "T04-03-MW12",
+          "name": "Permutasi",
+          "maps_to_cp": "MW-F-12-6-4",
+          "description": "Menganalisis dan mengaplikasikan konsep permutasi dalam penyelesaian masalah"
+        },
+        {
+          "id": "T04-04-MW12",
+          "name": "Kombinasi",
+          "maps_to_cp": "MW-F-12-6-4",
+          "description": "Menganalisis dan mengaplikasikan konsep kombinasi dalam penyelesaian masalah"
+        },
+        {
+          "id": "T04-05-MW12",
+          "name": "Peluang Kejadian",
+          "maps_to_cp": "MW-F-12-6-4",
+          "description": "Menerapkan konsep kombinatorik dalam menentukan peluang suatu kejadian"
+        },
+        {
+          "id": "T04-06-MW12",
+          "name": "Peluang Kejadian Majemuk",
+          "maps_to_cp": "MW-F-12-6-4",
+          "description": "Menerapkan konsep kombinatorik dalam menentukan peluang kejadian majemuk"
+        }
+      ]
+    }
+  },
+  "matematika_tingkat_lanjut": {
+    "grade_11": {
+      "subject": "Matematika Tingkat Lanjut Kelas XI",
+      "topics": [
+        {
+          "id": "T05-01-ML11",
+          "name": "Polinomial dan Operasi Aritmetika",
+          "maps_to_cp": "ML-F-11-1",
+          "description": "Menjelaskan definisi dan melakukan operasi aritmetika pada polinomial"
+        },
+        {
+          "id": "T05-02-ML11",
+          "name": "Pembagian dan Faktor Polinomial",
+          "maps_to_cp": "ML-F-11-1",
+          "description": "Melakukan pembagian polinomial dan menentukan faktor menggunakan Teorema Sisa dan Faktor"
+        },
+        {
+          "id": "T05-03-ML11",
+          "name": "Identitas Polinomial",
+          "maps_to_cp": "ML-F-11-1",
+          "description": "Membuktikan dan menggunakan identitas polinomial untuk menyelesaikan masalah"
+        },
+        {
+          "id": "T06-01-ML11",
+          "name": "Matriks dan Jenis-Jenisnya",
+          "maps_to_cp": "ML-F-11-1",
+          "description": "Mengidentifikasi jenis matriks dan operasi dasar pada matriks"
+        },
+        {
+          "id": "T06-02-ML11",
+          "name": "Determinan dan Invers Matriks",
+          "maps_to_cp": "ML-F-11-1",
+          "description": "Menentukan determinan dan invers matriks"
+        },
+        {
+          "id": "T06-03-ML11",
+          "name": "Transformasi Geometri dengan Matriks",
+          "maps_to_cp": "ML-F-11-1",
+          "description": "Menerapkan matriks dalam transformasi geometri dan komposisi transformasi"
+        },
+        {
+          "id": "T07-01-ML11",
+          "name": "Fungsi Trigonometri dan Lingkaran Satuan",
+          "maps_to_cp": "ML-F-11-1",
+          "description": "Menyatakan fungsi trigonometri menggunakan lingkaran satuan"
+        },
+        {
+          "id": "T07-02-ML11",
+          "name": "Fenomena Periodik dan Fungsi Trigonometri",
+          "maps_to_cp": "ML-F-11-1",
+          "description": "Memodelkan fenomena periodik dengan fungsi trigonometri"
+        },
+        {
+          "id": "T07-03-ML11",
+          "name": "Identitas Trigonometri",
+          "maps_to_cp": "ML-F-11-1",
+          "description": "Membuktikan dan menerapkan identitas trigonometri dan aturan cosinus-sinus"
+        },
+        {
+          "id": "T08-01-ML11",
+          "name": "Fungsi Rasional dan Akar",
+          "maps_to_cp": "ML-F-11-1",
+          "description": "Menentukan nilai dan menganalisis karakteristik fungsi rasional dan akar"
+        },
+        {
+          "id": "T08-02-ML11",
+          "name": "Fungsi Eksponensial dan Logaritma",
+          "maps_to_cp": "ML-F-11-1",
+          "description": "Menentukan nilai dan menganalisis karakteristik fungsi eksponensial dan logaritma"
+        },
+        {
+          "id": "T08-03-ML11",
+          "name": "Fungsi Non-Aljabar Lainnya",
+          "maps_to_cp": "ML-F-11-1",
+          "description": "Mengenal fungsi nilai mutlak, tangga, dan piecewise serta aplikasinya"
+        },
+        {
+          "id": "T09-01-ML11",
+          "name": "Vektor dan Operasi Aljabar",
+          "maps_to_cp": "ML-F-11-2",
+          "description": "Menyatakan vektor pada bidang datar dan melakukan operasi aljabar pada vektor"
+        },
+        {
+          "id": "T09-02-ML11",
+          "name": "Hasil Kali Titik dan Sudut Vektor",
+          "maps_to_cp": "ML-F-11-2",
+          "description": "Melakukan operasi hasil kali titik dan menentukan sudut antara dua vektor"
+        },
+        {
+          "id": "T09-03-ML11",
+          "name": "Proyeksi Vektor",
+          "maps_to_cp": "ML-F-11-2",
+          "description": "Menentukan proyeksi vektor dan panjang proyeksi skalar"
+        },
+        {
+          "id": "T09-04-ML11",
+          "name": "Pembuktian Geometris dengan Vektor",
+          "maps_to_cp": "ML-F-11-2",
+          "description": "Melakukan pembuktian teorema geometris menggunakan konsep vektor"
+        },
+        {
+          "id": "T10-01-ML11",
+          "name": "Persamaan Lingkaran",
+          "maps_to_cp": "ML-F-11-2",
+          "description": "Menyatakan sifat-sifat geometri dan menentukan persamaan lingkaran"
+        },
+        {
+          "id": "T10-02-ML11",
+          "name": "Persamaan Elips",
+          "maps_to_cp": "ML-F-11-2",
+          "description": "Menyatakan sifat-sifat geometri dan menentukan persamaan elips"
+        },
+        {
+          "id": "T10-03-ML11",
+          "name": "Garis Singgung Lingkaran",
+          "maps_to_cp": "ML-F-11-2",
+          "description": "Menentukan dan menghitung persamaan garis singgung lingkaran"
+        },
+        {
+          "id": "T11-01-ML11",
+          "name": "Variabel Acak dan Distribusi Peluang",
+          "maps_to_cp": "ML-F-11-3",
+          "description": "Memahami variabel acak diskrit dan fungsi peluang"
+        },
+        {
+          "id": "T11-02-ML11",
+          "name": "Distribusi Binomial",
+          "maps_to_cp": "ML-F-11-3",
+          "description": "Memahami dan menggunakan distribusi binomial dalam pemodelan data"
+        },
+        {
+          "id": "T11-03-ML11",
+          "name": "Distribusi Normal",
+          "maps_to_cp": "ML-F-11-3",
+          "description": "Memahami dan menggunakan distribusi normal dalam penyelesaian masalah"
+        }
+      ]
+    },
+    "grade_12": {
+      "subject": "Matematika Tingkat Lanjut Kelas XII",
+      "topics": [
+        {
+          "id": "T05-01-ML12",
+          "name": "Polinomial dan Operasi Aritmetika",
+          "maps_to_cp": "ML-F-12-1",
+          "description": "Melakukan operasi aritmetika pada polinomial"
+        },
+        {
+          "id": "T05-02-ML12",
+          "name": "Faktor dan Identitas Polinomial",
+          "maps_to_cp": "ML-F-12-1",
+          "description": "Menentukan faktor polinomial dan menggunakan identitas polinomial untuk menyelesaikan masalah"
+        },
+        {
+          "id": "T06-01-ML12",
+          "name": "Operasi Matriks",
+          "maps_to_cp": "ML-F-12-1",
+          "description": "Melakukan operasi aljabar pada matriks"
+        },
+        {
+          "id": "T06-02-ML12",
+          "name": "Matriks dan Transformasi Geometri",
+          "maps_to_cp": "ML-F-12-1",
+          "description": "Mengoperasikan komposisi transformasi geometri dengan bantuan matriks"
+        },
+        {
+          "id": "T07-01-ML12",
+          "name": "Fungsi Trigonometri Lanjut",
+          "maps_to_cp": "ML-F-12-1",
+          "description": "Menyatakan fungsi trigonometri menggunakan lingkaran satuan"
+        },
+        {
+          "id": "T07-02-ML12",
+          "name": "Pemodelan Fenomena Periodik",
+          "maps_to_cp": "ML-F-12-1",
+          "description": "Memodelkan fenomena periodik dengan fungsi trigonometri"
+        },
+        {
+          "id": "T07-03-ML12",
+          "name": "Identitas Trigonometri Lanjut",
+          "maps_to_cp": "ML-F-12-1",
+          "description": "Membuktikan dan menerapkan identitas trigonometri dan aturan cosinus-sinus"
+        },
+        {
+          "id": "T08-01-ML12",
+          "name": "Fungsi Non-Linear",
+          "maps_to_cp": "ML-F-12-1",
+          "description": "Menentukan nilai dan menganalisis karakteristik berbagai fungsi non-linear"
+        },
+        {
+          "id": "T08-02-ML12",
+          "name": "Aplikasi Fungsi dalam Pemodelan",
+          "maps_to_cp": "ML-F-12-1",
+          "description": "Memodelkan dan menyelesaikan permasalahan sehari-hari menggunakan berbagai fungsi"
+        },
+        {
+          "id": "T09-01-ML12",
+          "name": "Vektor Lanjut",
+          "maps_to_cp": "ML-F-12-2",
+          "description": "Menyatakan vektor pada bidang datar dan melakukan operasi aljabar pada vektor"
+        },
+        {
+          "id": "T09-02-ML12",
+          "name": "Pembuktian Geometris Vektor",
+          "maps_to_cp": "ML-F-12-2",
+          "description": "Membuktikan beberapa teorema geometris menggunakan konsep vektor"
+        },
+        {
+          "id": "T10-01-ML12",
+          "name": "Persamaan Lingkaran",
+          "maps_to_cp": "ML-F-12-2",
+          "description": "Menentukan persamaan lingkaran"
+        },
+        {
+          "id": "T10-02-ML12",
+          "name": "Persamaan Elips",
+          "maps_to_cp": "ML-F-12-2",
+          "description": "Menentukan persamaan elips"
+        },
+        {
+          "id": "T10-03-ML12",
+          "name": "Garis Singgung Lingkaran",
+          "maps_to_cp": "ML-F-12-2",
+          "description": "Menentukan persamaan garis singgung lingkaran"
+        },
+        {
+          "id": "T11-01-ML12",
+          "name": "Variabel Acak Lanjut",
+          "maps_to_cp": "ML-F-12-3",
+          "description": "Memahami konsep variabel acak diskrit dan kontinu"
+        },
+        {
+          "id": "T11-02-ML12",
+          "name": "Distribusi Binomial Lanjut",
+          "maps_to_cp": "ML-F-12-3",
+          "description": "Memecahkan permasalahan yang berkaitan dengan distribusi binomial"
+        },
+        {
+          "id": "T11-03-ML12",
+          "name": "Distribusi Normal Lanjut",
+          "maps_to_cp": "ML-F-12-3",
+          "description": "Memecahkan permasalahan yang berkaitan dengan distribusi normal"
+        },
+        {
+          "id": "T12-01-ML12",
+          "name": "Limit Fungsi",
+          "maps_to_cp": "ML-F-12-4",
+          "description": "Memahami limit dan sifat-sifat limit"
+        },
+        {
+          "id": "T12-02-ML12",
+          "name": "Turunan Fungsi",
+          "maps_to_cp": "ML-F-12-4",
+          "description": "Menentukan turunan fungsi aljabar dan trigonometri"
+        },
+        {
+          "id": "T12-03-ML12",
+          "name": "Aplikasi Turunan",
+          "maps_to_cp": "ML-F-12-4",
+          "description": "Menerapkan turunan untuk sketsa kurva, gradien, garis singgung, dan optimasi"
+        },
+        {
+          "id": "T12-04-ML12",
+          "name": "Integral Tak Tentu",
+          "maps_to_cp": "ML-F-12-4",
+          "description": "Menemukan dan menerapkan konsep integral tak tentu"
+        },
+        {
+          "id": "T12-05-ML12",
+          "name": "Integral Tentu",
+          "maps_to_cp": "ML-F-12-4",
+          "description": "Menemukan dan menerapkan konsep integral tentu"
+        },
+        {
+          "id": "T12-06-ML12",
+          "name": "Teorema Dasar Kalkulus",
+          "maps_to_cp": "ML-F-12-4",
+          "description": "Memahami teorema dasar kalkulus sebagai penghubung antara turunan dan integral"
+        }
+      ]
+    }
+  },
+  "summary": {
+    "total_topics": 101,
+    "breakdown": {
+      "matematika_wajib_grade_11": 26,
+      "matematika_wajib_grade_12": 26,
+      "matematika_lanjut_grade_11": 22,
+      "matematika_lanjut_grade_12": 27
+    },
+    "note": "Each topic is immutable and maps to one or more CP items. Topics are teaching units ready for pricing and scheduling."
+  }
+}
