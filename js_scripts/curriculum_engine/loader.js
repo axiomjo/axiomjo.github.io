@@ -1,8 +1,9 @@
-window.loadDomain = async function () {
+console.log("🔥 THIS IS LOADER.JS");
 
-    const res = await fetch(
-        "curriculum/kurikulum_merdeka/matematika/domain/D-MTH-003-SEQUENCES.json"
-    );
+window.loadDomain = async function (path) {
+
+    console.log("======== PATH RECEIVED:", path);
+    const res = await fetch(path);
 
     return await res.json();
 };

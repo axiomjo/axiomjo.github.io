@@ -1,0 +1,161 @@
+{
+  "metadata": {
+    "curriculum": "Microsoft IoT for Beginners (12-Week, 24-Lesson)",
+    "document_source": "Microsoft Reactor / GitHub Open Source Curriculum",
+    "extraction_date": "2026-07-04",
+    "note": "Immutable Lesson Index where each lesson is an individual tracking outcome.",
+    "id_format": "IOT-[PROJECT_ABBREVIATION]-L[LESSON_NUMBER]"
+  },
+
+  "internet_of_things": {
+    "subject_name": "Internet of Things for Beginners",
+    "curriculum_version": "v1.0.0",
+    "description": "A project-based walkthrough of IoT fundamentals from edge devices to cloud analytics.",
+    "lessons": [
+      {
+        "id": "IOT-INTRO-L01",
+        "section_name": "Introduction to IoT",
+        "lesson_title": "Introduction to IoT",
+        "raw_text": "Define the core components of an IoT ecosystem, analyze the interaction between physical devices and the cloud, and trace the flow of telemetry data from sensor collection to cloud storage."
+      },
+      {
+        "id": "IOT-INTRO-L02",
+        "section_name": "Introduction to IoT",
+        "lesson_title": "IoT Hardware",
+        "raw_text": "Differentiate between Microcontrollers (MCUs) and Single-Board Computers (SBCs), evaluate hardware resource constraints, and assemble developmental boards like the Wio Terminal or Raspberry Pi."
+      },
+      {
+        "id": "IOT-INTRO-L03",
+        "section_name": "Introduction to IoT",
+        "lesson_title": "Interacting with Hardware",
+        "raw_text": "Program General-Purpose Input/Output (GPIO) pins to interface with physical components, read values from digital sensors, and drive basic digital actuators."
+      },
+      {
+        "id": "IOT-INTRO-L04",
+        "section_name": "Introduction to IoT",
+        "lesson_title": "Connecting to the Internet",
+        "raw_text": "Implement the Publish-Subscribe messaging pattern using the lightweight MQTT protocol, configure a local network client, and route basic telemetry messages to a public MQTT broker."
+      },
+      {
+        "id": "IOT-AGRI-L05",
+        "section_name": "Digital Agriculture",
+        "lesson_title": "Sensors and Calibration",
+        "raw_text": "Interface with analog soil moisture sensors, interpret analog-to-digital converter (ADC) voltage variations, and program operational calibration code to account for varying ambient conditions."
+      },
+      {
+        "id": "IOT-AGRI-L06",
+        "section_name": "Digital Agriculture",
+        "lesson_title": "Actuators and Automated Control",
+        "raw_text": "Interface with digital relays to program automated high-voltage switching loops, establishing local sensor-actuator feedback control systems without reliance on cloud processing."
+      },
+      {
+        "id": "IOT-AGRI-L07",
+        "section_name": "Digital Agriculture",
+        "lesson_title": "Securing Your IoT Device",
+        "raw_text": "Examine device-to-cloud security mechanisms, configure hardware-level credentials using symmetric cryptographic keys, and provision secure access tokens for encrypted transmission."
+      },
+      {
+        "id": "IOT-AGRI-L08",
+        "section_name": "Digital Agriculture",
+        "lesson_title": "Cloud Ingestion",
+        "raw_text": "Provision cloud-based device registries and cloud gateways, securely connect physical devices to an internet-scale platform, and monitor stream ingest pipelines."
+      },
+      {
+        "id": "IOT-AGRI-L09",
+        "section_name": "Digital Agriculture",
+        "lesson_title": "Serverless Logic",
+        "raw_text": "Build serverless function architectures triggered directly by incoming telemetry streams, applying remote business logic routines asynchronously in the cloud."
+      },
+      {
+        "id": "IOT-AGRI-L10",
+        "section_name": "Digital Agriculture",
+        "lesson_title": "Directing Your Actuators from the Cloud",
+        "raw_text": "Route cloud-to-device (C2D) commands back through cloud gateways down to edge devices, enabling remote or automated central cloud override of physical actuators."
+      },
+      {
+        "id": "IOT-LOGI-L11",
+        "section_name": "Smart Logistics",
+        "lesson_title": "Location Tracking",
+        "raw_text": "Interface hardware with GPS/GNSS receiver modules, decode standard raw NMEA coordinate strings, and extract precise longitude, latitude, and timestamp information."
+      },
+      {
+        "id": "IOT-LOGI-L12",
+        "section_name": "Smart Logistics",
+        "lesson_title": "Time-Series Data Storage",
+        "raw_text": "Architect high-throughput Time-Series databases optimized for historical streaming telemetry records, implementing effective data retention configurations."
+      },
+      {
+        "id": "IOT-LOGI-L13",
+        "section_name": "Smart Logistics",
+        "lesson_title": "Data Visualization",
+        "raw_text": "Connect real-time visualization frameworks to historical time-series backends, rendering data coordinates dynamically onto map interfaces for asset tracking."
+      },
+      {
+        "id": "IOT-LOGI-L14",
+        "section_name": "Smart Logistics",
+        "lesson_title": "Alerting and Geofencing",
+        "raw_text": "Calculate geospatial spatial boundaries and execute runtime geofencing math to trigger automated alerts when moving asset coordinates transition boundaries."
+      },
+      {
+        "id": "IOT-FACT-L15",
+        "section_name": "Smart Factory",
+        "lesson_title": "Introduction to AI at the Edge",
+        "raw_text": "Evaluate constraints of low-latency, offline machine learning inferencing at the hardware edge versus high-latency cloud machine learning compute options."
+      },
+      {
+        "id": "IOT-FACT-L16",
+        "section_name": "Smart Factory",
+        "lesson_title": "Image Classification at the Edge",
+        "raw_text": "Gather structured visual training datasets, train an automated image classification model in the cloud, export it to specialized edge runtime binaries, and execute local item sorting verification."
+      },
+      {
+        "id": "IOT-FACT-L17",
+        "section_name": "Smart Factory",
+        "lesson_title": "Voice Controllable Devices",
+        "raw_text": "Capture low-power analog acoustic patterns locally at the edge, converting human auditory speech markers to discrete local logic operations."
+      },
+      {
+        "id": "IOT-RETL-L18",
+        "section_name": "Smart Retail",
+        "lesson_title": "Object Detection",
+        "raw_text": "Differentiate object classification from precise multi-class localized object detection, training visual algorithms to identify specific coordinates of objects within complex live images."
+      },
+      {
+        "id": "IOT-RETL-L19",
+        "section_name": "Smart Retail",
+        "lesson_title": "Object Detection at the Edge",
+        "raw_text": "Deploy resource-optimized pre-trained target detection weights directly onto edge processor hardware setups, processing high-speed visual frame counting in local environments."
+      },
+      {
+        "id": "IOT-RETL-L20",
+        "section_name": "Smart Retail",
+        "lesson_title": "Predictive Maintenance",
+        "raw_text": "Apply statistical regression analysis models on streaming machine vibrations and thermal arrays to forecast operational industrial breakdowns before failure thresholds arrive."
+      },
+      {
+        "id": "IOT-CONS-L21",
+        "section_name": "Smart Consumer",
+        "lesson_title": "Speech Recognition",
+        "raw_text": "Capture hardware audio waves and stream compressed streams to cloud systems for precise, real-time conversion into raw structured data text using Automatic Speech Recognition (ASR)."
+      },
+      {
+        "id": "IOT-CONS-L22",
+        "section_name": "Smart Consumer",
+        "lesson_title": "Language Understanding",
+        "raw_text": "Process text records using cloud Natural Language Understanding (NLU) engines to extract intent intents and parameter entities from raw conversation sentences."
+      },
+      {
+        "id": "IOT-CONS-L23",
+        "section_name": "Smart Consumer",
+        "lesson_title": "Text to Speech",
+        "raw_text": "Transform system text response payloads back into audible waveforms via deep neural engine text-to-speech (TTS) services, broadcasting them locally via edge hardware speaker peripherals."
+      },
+      {
+        "id": "IOT-CONS-L24",
+        "section_name": "Smart Consumer",
+        "lesson_title": "Localization",
+        "raw_text": "Implement system multi-language translation localization files, converting currency units, date parameters, and conversation behaviors to meet cultural regional standards."
+      }
+    ]
+  }
+}

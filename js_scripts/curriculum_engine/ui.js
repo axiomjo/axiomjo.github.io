@@ -1,66 +1,124 @@
 console.log("============woyyy UI LOADED");
-window.start = async function() {
-    
-   
-    const domain = await loadDomain();
 
-    const lookup = buildLookup(domain);
+window.start = async function () {
+
+    // ===============================
+    // Available graphs
+    // ===============================
+
+    const GRAPHS = {
+
+        merdeka:
+            "../curriculum/kurikulum_merdeka/matematika/domain/D-MTH-003-SEQUENCES.json",
+
+        apaini:
+            "../curriculum/microsoft_open_source/iot/domain/IOT-ALL.json"
+
+    };
+
+    // ===============================
+    // UI references
+    // ===============================
+
+    const selector = document.getElementById("curriculumSelect");
 
     const app = document.getElementById("app");
 
     let mastered = new Set();
 
-    console.log("============woyyy data dta LOADED");
-    console.log("DOMAIN =", domain);
-    console.log("TOPICS =", domain.topics);
-    console.log("APP =", document.getElementById("app"));
+    // ===============================
+    // Load initial graph
+    // ===============================
 
+    let domain = await loadDomain(GRAPHS[selector.value]);
+
+    let lookup = buildLookup(domain);
+
+    console.log("DOMAIN =", domain);
+
+    // ===============================
+    // Switch curriculum
+    // ===============================
+
+    selector.onchange = async () => {
+
+        mastered.clear();
+
+        domain = await loadDomain(
+            GRAPHS[selector.value]
+        );
+
+        lookup = buildLookup(domain);
+
+        console.log("Switched to:", selector.value);
+
+        render();
+
+    };
+
+    // ===============================
+    // Render
+    // ===============================
 
     function render() {
 
         app.innerHTML = "";
 
+        // ---------- Header ----------
+        const header = document.createElement("div");
+
+        header.className = "curriculum-header";
+
+        header.innerHTML = `
+            <h2>${domain.domain.name}</h2>
+
+            <p>
+                ${domain.domain.curriculum}
+                •
+                ${domain.domain.subject}
+                •
+                Grade ${domain.domain.grade}
+            </p>
+
+            <small>${domain.domain.source}</small>
+        `;
+
+        app.appendChild(header);
+
+        // ---------- Topic cards ----------
         domain.topics.forEach(topic => {
-             console.log("=========== Processing:", topic.name);
 
             const div = document.createElement("div");
 
+            const prereqs =
+                topic.prerequisites ?? [];
 
-            const prereqs = topic.prerequisites ?? [];
+            const masteredAlready =
+                mastered.has(topic.id);
 
-            const masteredAlready = mastered.has(topic.id);
+            const available =
+                prereqs.every(p =>
+                    mastered.has(p.id)
+                );
 
+            if (masteredAlready) {
 
-
-            const available = prereqs.every(p =>
-                mastered.has(p.id)
-            );
-
-            if(masteredAlready){
-
-                div.className = "topic-card mastered";
-
-            }
-            else if(available){
-
-                div.className = "topic-card available";
+                div.className =
+                    "topic-card mastered";
 
             }
-            else{
+            else if (available) {
 
-                div.className = "topic-card locked";
+                div.className =
+                    "topic-card available";
 
             }
-            console.log({
-                topic: topic.name,
-                masteredAlready,
-                available,
-                prereqs
-            });
+            else {
 
-            const isLocked = !prereqs.every(p =>
-                mastered.has(p.id)
-            );
+                div.className =
+                    "topic-card locked";
+
+            }
 
             const status =
                 masteredAlready
@@ -69,12 +127,12 @@ window.start = async function() {
                         ? "🟢 Available"
                         : "🔒 Locked";
 
-
             div.innerHTML = `
                 <strong>${topic.name}</strong>
-                <br/>
+                <br>
                 Status: ${status}
             `;
+
             div.onclick = () => {
 
                 if (!available) return;
@@ -83,17 +141,27 @@ window.start = async function() {
 
                 console.log("Mastered:", topic.name);
 
-               if (typeof getUnlocked === "function") {
-                    console.log("Unlocks:", getUnlocked(topic.id, domain));
+                if (typeof getUnlocked === "function") {
+
+                    console.log(
+                        "Unlocks:",
+                        getUnlocked(topic.id, domain)
+                    );
+
                 }
+
                 render();
+
             };
 
             app.appendChild(div);
+
         });
+
     }
 
     render();
-}
+
+};
 
 start();

@@ -1,0 +1,281 @@
+{
+  "metadata": {
+    "curriculum": "Microsoft IoT for Beginners (12-Week, 24-Lesson)",
+    "level": "Domains & Immutable Topics Mapping",
+    "source": [
+      "Microsoft Reactor / GitHub Open Source Curriculum"
+    ],
+    "note": "Cross-cutting architectural domains containing atomic, non-linear teaching units.",
+    "extraction_date": "2026-07-04"
+  },
+  "domains": [
+    {
+      "id": "D-IOT-HW",
+      "name": "Hardware & Electrical Fundamentals",
+      "description": "Physical microprocessing architecture, electrical pin configurations, signaling, and edge-bound execution parameters.",
+      "topics": [
+        {
+          "id": "T-HW-01",
+          "name": "Microcontroller Unit (MCU) Architecture",
+          "maps_to_cp": "IOT-INTRO-L02",
+          "description": "Analyzing bare-metal computing systems running single-app loops directly on flash memory without an underlying operating system."
+        },
+        {
+          "id": "T-HW-02",
+          "name": "Single-Board Computer (SBC) Architecture",
+          "maps_to_cp": "IOT-INTRO-L02",
+          "description": "Analyzing full microprocessor-driven systems that run multitasking operating systems (like Linux) on shared hardware resources."
+        },
+        {
+          "id": "T-HW-03",
+          "name": "Digital Signals and Logic Levels",
+          "maps_to_cp": "IOT-INTRO-L03",
+          "description": "Understanding discrete binary hardware states represented as high voltage values vs ground voltage levels."
+        },
+        {
+          "id": "T-HW-04",
+          "name": "GPIO Electrical Pin Configuration",
+          "maps_to_cp": "IOT-INTRO-L03",
+          "description": "Configuring input vs output directional modes, pull-up resistors, and pull-down states on physical pin headers."
+        },
+        {
+          "id": "T-HW-05",
+          "name": "Digital Input Sensors",
+          "maps_to_cp": "IOT-INTRO-L03",
+          "description": "Reading and debouncing binary state data from physical sensor endpoints such as buttons or basic motion switches."
+        },
+        {
+          "id": "T-HW-06",
+          "name": "Digital Output Actuators",
+          "maps_to_cp": "IOT-INTRO-L03",
+          "description": "Driving power states to low-draw physical indicators such as light emitting diodes (LEDs) or active buzzers."
+        },
+        {
+          "id": "T-HW-07",
+          "name": "Analog Voltage Signaling",
+          "maps_to_cp": "IOT-AGRI-L05",
+          "description": "Interpreting continuous wave electrical voltages representing environmental variables before digital quantization occurs."
+        },
+        {
+          "id": "T-HW-08",
+          "name": "Analog-to-Digital Converter (ADC) Resolution",
+          "maps_to_cp": "IOT-AGRI-L05",
+          "description": "Mapping continuous analog sensor ranges into numerical bit integer values based on device voltage references."
+        },
+        {
+          "id": "T-HW-09",
+          "name": "Sensor Calibration and Offset Math",
+          "maps_to_cp": "IOT-AGRI-L05",
+          "description": "Applying software mapping mathematical algorithms to translate raw integer readings into standard metric units."
+        },
+        {
+          "id": "T-HW-10",
+          "name": "Relay Mechanics and Circuit Isolation",
+          "maps_to_cp": "IOT-AGRI-L06",
+          "description": "Using low-power microchip signals to energize internal coils, safely switching high-power main electrical circuits."
+        },
+        {
+          "id": "T-HW-11",
+          "name": "Edge-Bound Closed-Loop Feedback Control",
+          "maps_to_cp": "IOT-AGRI-L06",
+          "description": "Programming local threshold conditional logic loops where direct sensor readings immediately trigger actuator states offline."
+        },
+        {
+          "id": "T-HW-12",
+          "name": "GPS/GNSS Satellite Communication Basics",
+          "maps_to_cp": "IOT-LOGI-L11",
+          "description": "Understanding how hardware antenna configurations compute positioning fixes via trilateration algorithms from tracking arrays."
+        },
+        {
+          "id": "T-HW-13",
+          "name": "Audio Data Ingestion and Streaming",
+          "maps_to_cp": "IOT-CONS-L21",
+          "description": "Encoding raw microphone inputs into compact formats (like WAV/FLAC) for efficient, high-speed upstream transmission."
+        }
+      ]
+    },
+    {
+      "id": "D-IOT-NET",
+      "name": "Networking & Ingestion Protocols",
+      "description": "Data transmission structures, routing topologies, secure connectivity handshakes, and ingestion architectures.",
+      "topics": [
+        {
+          "id": "T-NET-01",
+          "name": "Publish-Subscribe Network Topology",
+          "maps_to_cp": "IOT-INTRO-L04",
+          "description": "Differentiating decouple-based messaging architectures from traditional client-server request-response network protocols."
+        },
+        {
+          "id": "T-NET-02",
+          "name": "MQTT Central Broker Architecture",
+          "maps_to_cp": "IOT-INTRO-L04",
+          "description": "Understanding the server role responsible for receiving published payloads, tracking clients, and filtering matching destinations."
+        },
+        {
+          "id": "T-NET-03",
+          "name": "MQTT Hierarchical Topic Design",
+          "maps_to_cp": "IOT-INTRO-L04",
+          "description": "Structuring structured payload paths using forward slashes and understanding single-level vs multi-level wildcards."
+        },
+        {
+          "id": "T-NET-04",
+          "name": "TLS/SSL Encrypted Transmissions",
+          "maps_to_cp": "IOT-AGRI-L07",
+          "description": "Securing raw data network packets via Transport Layer Security handshakes over standard TCP socket connections."
+        },
+        {
+          "id": "T-NET-05",
+          "name": "Symmetric Token-Based Device Security",
+          "maps_to_cp": "IOT-AGRI-L07",
+          "description": "Generating short-lived Shared Access Signatures using pre-shared HMAC keys for scalable cloud identity proofing."
+        },
+        {
+          "id": "T-NET-06",
+          "name": "Cloud Gateway Device Registries",
+          "maps_to_cp": "IOT-AGRI-L08",
+          "description": "Managing cloud-side asset directories where individual hardware identities must be whitelisted before establishing telemetry handshakes."
+        },
+        {
+          "id": "T-NET-07",
+          "name": "Message Routing and Endpoint Rules",
+          "maps_to_cp": "IOT-AGRI-L08",
+          "description": "Configuring central cloud gateway parameters to sort incoming payload streams based on body content parsing rules."
+        }
+      ]
+    },
+    {
+      "id": "D-IOT-DATA",
+      "name": "Data Analytics & Processing Systems",
+      "description": "Cloud processing, serverless trigger environments, historical data partitioning, and spatial analytics calculations.",
+      "topics": [
+        {
+          "id": "T-DATA-01",
+          "name": "Telemetry Ingestion Pipelines",
+          "maps_to_cp": "IOT-INTRO-L01",
+          "description": "Understanding how time-stamped environmental measurements flow uni-directionally from physical sensors to permanent cloud storage systems."
+        },
+        {
+          "id": "T-DATA-02",
+          "name": "Cloud-to-Device Command Control Loops",
+          "maps_to_cp": "IOT-INTRO-L01",
+          "description": "Understanding downstream control flow where remote servers issue operational instructions back to physical hardware units."
+        },
+        {
+          "id": "T-DATA-03",
+          "name": "Serverless Compute Triggers",
+          "maps_to_cp": "IOT-AGRI-L09",
+          "description": "Configuring ephemeral event handlers that instantiate memory execution containers exclusively upon telemetry arrivals."
+        },
+        {
+          "id": "T-DATA-04",
+          "name": "Downstream Cloud Registry Device Twins",
+          "maps_to_cp": "IOT-AGRI-L10",
+          "description": "Synchronizing state variables via cloud JSON metadata maps that track desired states vs reported hardware configurations."
+        },
+        {
+          "id": "T-DATA-05",
+          "name": "NMEA-0183 Sentence Tokenization",
+          "maps_to_cp": "IOT-LOGI-L11",
+          "description": "Parsing comma-delimited raw serial strings to isolate latitude, longitude, knots speed, and precise atomic times."
+        },
+        {
+          "id": "T-DATA-06",
+          "name": "Time-Series Partitioning Strategy",
+          "maps_to_cp": "IOT-LOGI-L12",
+          "description": "Structuring spatial table indexes optimized around chronologically sorted append-heavy indexes to avoid standard query bottlenecks."
+        },
+        {
+          "id": "T-DATA-07",
+          "name": "Geospatial Coordinate Data Layers",
+          "maps_to_cp": "IOT-LOGI-L13",
+          "description": "Transforming decimal degree geometric markers into standardized coordinate formats for visual mapping rendering."
+        },
+        {
+          "id": "T-DATA-08",
+          "name": "Point-in-Polygon Geofencing Mathematics",
+          "maps_to_cp": "IOT-LOGI-L14",
+          "description": "Implementing ray-casting geometric algorithms to test if an active point coordinate lies inside virtual coordinate sets."
+        },
+        {
+          "id": "T-DATA-09",
+          "name": "Resource Dictionary Localization Architectures",
+          "maps_to_cp": "IOT-CONS-L24",
+          "description": "Decoupling hardcoded system prompt values into separate lookup string configurations organized by language code and territory standards."
+        }
+      ]
+    },
+    {
+      "id": "D-IOT-AI",
+      "name": "Edge AI & Cognitive Services",
+      "description": "Computer vision pipelines, dataset preparation, local hardware acceleration runtimes, speech decoding, and natural language interfaces.",
+      "topics": [
+        {
+          "id": "T-AI-01",
+          "name": "Edge Inference vs Cloud Training Paradigms",
+          "maps_to_cp": "IOT-FACT-L15",
+          "description": "Differentiating memory-intensive backward propagation model training from low-overhead forward propagation testing pipelines."
+        },
+        {
+          "id": "T-AI-02",
+          "name": "Convolutional Image Dataset Preparation",
+          "maps_to_cp": "IOT-FACT-L16",
+          "description": "Sizing, labeling, normalizing, and partitioning visual training frame directories to minimize overfitting anomalies."
+        },
+        {
+          "id": "T-AI-03",
+          "name": "Model Quantization and Edge Target Compilation",
+          "maps_to_cp": "IOT-FACT-L16",
+          "description": "Converting heavy floating-point tensor weights into compact fixed-point integer mathematical files for small hardware targets."
+        },
+        {
+          "id": "T-AI-04",
+          "name": "Object Localization vs Whole-Image Classification",
+          "maps_to_cp": "IOT-RETL-L18",
+          "description": "Contrast identifying what an entire scene depicts against computing exactly where multiple target contours reside inside the same scene."
+        },
+        {
+          "id": "T-AI-05",
+          "name": "Bounding Box Spatial Coordinates",
+          "maps_to_cp": "IOT-RETL-L18",
+          "description": "Interpreting network outputs that deliver target prediction margins along with boundary coordinates (X-min, Y-min, height, width)."
+        },
+        {
+          "id": "T-AI-06",
+          "name": "Embedded Hardware Neural Runtimes",
+          "maps_to_cp": "IOT-RETL-L19",
+          "description": "Managing software environments optimized to execute hardware-accelerated matrix math directly on local computing boards."
+        },
+        {
+          "id": "T-AI-07",
+          "name": "Statistical Regression for Predictive Forecasting",
+          "maps_to_cp": "IOT-RETL-L20",
+          "description": "Fitting numerical curves over historic vibration or temperature trend data points to compute time-to-failure calculations."
+        },
+        {
+          "id": "T-AI-08",
+          "name": "Automatic Speech Recognition (ASR) Decoders",
+          "maps_to_cp": "IOT-CONS-L21",
+          "description": "Processing audio signals through remote acoustic and language models to output matched alphanumeric text sentences."
+        },
+        {
+          "id": "T-AI-09",
+          "name": "Natural Language Understanding (NLU) Intent Classifiers",
+          "maps_to_cp": "IOT-CONS-L22",
+          "description": "Applying natural language processing parsing methods to identify the specific action request embedded within an arbitrary sentence string."
+        },
+        {
+          "id": "T-AI-10",
+          "name": "NLU Entity Extraction Pipelines",
+          "maps_to_cp": "IOT-CONS-L22",
+          "description": "Isolating keyword variables, names, values, or metrics from dynamic sentence structures to feed target application logic inputs."
+        },
+        {
+          "id": "T-AI-11",
+          "name": "Neural Text-to-Speech (TTS) Speech Synthesis",
+          "maps_to_cp": "IOT-CONS-L23",
+          "description": "Generating fluid human-sounding audio waveforms from plain system text strings using phoneme translation dictionaries."
+        }
+      ]
+    }
+  ]
+}

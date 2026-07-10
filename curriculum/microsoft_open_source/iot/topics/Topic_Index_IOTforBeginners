@@ -1,0 +1,264 @@
+{
+  "metadata": {
+    "curriculum": "Microsoft IoT for Beginners (12-Week, 24-Lesson)",
+    "level": "Topics (Immutable Teaching Units)",
+    "source": [
+      "Microsoft Reactor / GitHub Open Source Curriculum"
+    ],
+    "note": "Finely granulated immutable teaching units. Format: T[ORDER]-[SUBORDER]-[ABBREVIATION]",
+    "extraction_date": "2026-07-04"
+  },
+  "internet_of_things": {
+    "granular_iot": {
+      "subject": "Internet of Things for Beginners",
+      "topics": [
+        {
+          "id": "T01-01-IOT",
+          "name": "Telemetry Ingestion Pipelines",
+          "maps_to_cp": "IOT-INTRO-L01",
+          "description": "Understanding how time-stamped environmental measurements flow uni-directionally from physical sensors to permanent cloud storage systems."
+        },
+        {
+          "id": "T01-02-IOT",
+          "name": "Cloud-to-Device Command Control Loops",
+          "maps_to_cp": "IOT-INTRO-L01",
+          "description": "Understanding downstream control flow where remote servers issue operational instructions back to physical hardware units."
+        },
+        {
+          "id": "T01-03-IOT",
+          "name": "Microcontroller Unit (MCU) Architecture",
+          "maps_to_cp": "IOT-INTRO-L02",
+          "description": "Analyzing bare-metal computing systems running single-app loops directly on flash memory without an underlying operating system."
+        },
+        {
+          "id": "T01-04-IOT",
+          "name": "Single-Board Computer (SBC) Architecture",
+          "maps_to_cp": "IOT-INTRO-L02",
+          "description": "Analyzing full microprocessor-driven systems that run multitasking operating systems (like Linux) on shared hardware resources."
+        },
+        {
+          "id": "T01-05-IOT",
+          "name": "Digital Signals and Logic Levels",
+          "maps_to_cp": "IOT-INTRO-L03",
+          "description": "Understanding discrete binary hardware states represented as high voltage values vs ground voltage levels."
+        },
+        {
+          "id": "T01-06-IOT",
+          "name": "GPIO Electrical Pin Configuration",
+          "maps_to_cp": "IOT-INTRO-L03",
+          "description": "Configuring input vs output directional modes, pull-up resistors, and pull-down states on physical pin headers."
+        },
+        {
+          "id": "T01-07-IOT",
+          "name": "Digital Input Sensors",
+          "maps_to_cp": "IOT-INTRO-L03",
+          "description": "Reading and debouncing binary state data from physical sensor endpoints such as buttons or basic motion switches."
+        },
+        {
+          "id": "T01-08-IOT",
+          "name": "Digital Output Actuators",
+          "maps_to_cp": "IOT-INTRO-L03",
+          "description": "Driving power states to low-draw physical indicators such as light emitting diodes (LEDs) or active buzzers."
+        },
+        {
+          "id": "T01-09-IOT",
+          "name": "Publish-Subscribe Network Topology",
+          "maps_to_cp": "IOT-INTRO-L04",
+          "description": "Differentiating decouple-based messaging architectures from traditional client-server request-response network protocols."
+        },
+        {
+          "id": "T01-10-IOT",
+          "name": "MQTT Central Broker Architecture",
+          "maps_to_cp": "IOT-INTRO-L04",
+          "description": "Understanding the server role responsible for receiving published payloads, tracking clients, and filtering matching destinations."
+        },
+        {
+          "id": "T01-11-IOT",
+          "name": "MQTT Hierarchical Topic Design",
+          "maps_to_cp": "IOT-INTRO-L04",
+          "description": "Structuring structured payload paths using forward slashes and understanding single-level vs multi-level wildcards."
+        },
+        {
+          "id": "T02-01-IOT",
+          "name": "Analog Voltage Signaling",
+          "maps_to_cp": "IOT-AGRI-L05",
+          "description": "Interpreting continuous wave electrical voltages representing environmental variables before digital quantization occurs."
+        },
+        {
+          "id": "T02-02-IOT",
+          "name": "Analog-to-Digital Converter (ADC) Resolution",
+          "maps_to_cp": "IOT-AGRI-L05",
+          "description": "Mapping continuous analog sensor ranges into numerical bit integer values based on device voltage references."
+        },
+        {
+          "id": "T02-03-IOT",
+          "name": "Sensor Calibration and Offset Math",
+          "maps_to_cp": "IOT-AGRI-L05",
+          "description": "Applying software mapping mathematical algorithms to translate raw integer readings into standard metric units."
+        },
+        {
+          "id": "T02-04-IOT",
+          "name": "Relay Mechanics and Circuit Isolation",
+          "maps_to_cp": "IOT-AGRI-L06",
+          "description": "Using low-power microchip signals to energize internal coils, safely switching high-power main electrical circuits."
+        },
+        {
+          "id": "T02-05-IOT",
+          "name": "Edge-Bound Closed-Loop Feedback Control",
+          "maps_to_cp": "IOT-AGRI-L06",
+          "description": "Programming local threshold conditional logic loops where direct sensor readings immediately trigger actuator states offline."
+        },
+        {
+          "id": "T02-06-IOT",
+          "name": "TLS/SSL Encrypted Transmissions",
+          "maps_to_cp": "IOT-AGRI-L07",
+          "description": "Securing raw data network packets via Transport Layer Security handshakes over standard TCP socket connections."
+        },
+        {
+          "id": "T02-07-IOT",
+          "name": "Symmetric Token-Based Device Security",
+          "maps_to_cp": "IOT-AGRI-L07",
+          "description": "Generating short-lived Shared Access Signatures using pre-shared HMAC keys for scalable cloud identity proofing."
+        },
+        {
+          "id": "T02-08-IOT",
+          "name": "Cloud Gateway Device Registries",
+          "maps_to_cp": "IOT-AGRI-L08",
+          "description": "Managing cloud-side asset directories where individual hardware identities must be whitelisted before establishing telemetry handshakes."
+        },
+        {
+          "id": "T02-09-IOT",
+          "name": "Message Routing and Endpoint Rules",
+          "maps_to_cp": "IOT-AGRI-L08",
+          "description": "Configuring central cloud gateway parameters to sort incoming payload streams based on body content parsing rules."
+        },
+        {
+          "id": "T02-10-IOT",
+          "name": "Serverless Compute Triggers",
+          "maps_to_cp": "IOT-AGRI-L09",
+          "description": "Configuring ephemeral event handlers that instantiate memory execution containers exclusively upon telemetry arrivals."
+        },
+        {
+          "id": "T02-11-IOT",
+          "name": "Downstream Cloud Registry Device Twins",
+          "maps_to_cp": "IOT-AGRI-L10",
+          "description": "Synchronizing state variables via cloud JSON metadata maps that track desired states vs reported hardware configurations."
+        },
+        {
+          "id": "T03-01-IOT",
+          "name": "GPS/GNSS Satellite Communication Basics",
+          "maps_to_cp": "IOT-LOGI-L11",
+          "description": "Understanding how hardware antenna configurations compute positioning fixes via trilateration algorithms from tracking arrays."
+        },
+        {
+          "id": "T03-02-IOT",
+          "name": "NMEA-0183 Sentence Tokenization",
+          "maps_to_cp": "IOT-LOGI-L11",
+          "description": "Parsing comma-delimited raw serial strings to isolate latitude, longitude, knots speed, and precise atomic times."
+        },
+        {
+          "id": "T03-03-IOT",
+          "name": "Time-Series Partitioning Strategy",
+          "maps_to_cp": "IOT-LOGI-L12",
+          "description": "Structuring spatial table indexes optimized around chronologically sorted append-heavy indexes to avoid standard query bottlenecks."
+        },
+        {
+          "id": "T03-04-IOT",
+          "name": "Geospatial Coordinate Data Layers",
+          "maps_to_cp": "IOT-LOGI-L13",
+          "description": "Transforming decimal degree geometric markers into standardized coordinate formats for visual mapping rendering."
+        },
+        {
+          "id": "T03-05-IOT",
+          "name": "Point-in-Polygon Geofencing Mathematics",
+          "maps_to_cp": "IOT-LOGI-L14",
+          "description": "Implementing ray-casting geometric algorithms to test if an active point coordinate lies inside virtual coordinate sets."
+        },
+        {
+          "id": "T04-01-IOT",
+          "name": "Edge Inference vs Cloud Training Paradigms",
+          "maps_to_cp": "IOT-FACT-L15",
+          "description": "Differentiating memory-intensive backward propagation model training from low-overhead forward propagation testing pipelines."
+        },
+        {
+          "id": "T04-02-IOT",
+          "name": "Convolutional Image Dataset Preparation",
+          "maps_to_cp": "IOT-FACT-L16",
+          "description": "Sizing, labeling, normalizing, and partitioning visual training frame directories to minimize overfitting anomalies."
+        },
+        {
+          "id": "T04-03-IOT",
+          "name": "Model Quantization and Edge Target Compilation",
+          "maps_to_cp": "IOT-FACT-L16",
+          "description": "Converting heavy floating-point tensor weights into compact fixed-point integer mathematical files for small hardware targets."
+        },
+        {
+          "id": "T04-04-IOT",
+          "name": "Acoustic Wave Sampling and ADC Interfacing",
+          "maps_to_cp": "IOT-FACT-L17",
+          "description": "Converting physical pressure voice changes into digital pulse configurations via raw sampling frequencies."
+        },
+        {
+          "id": "T05-01-IOT",
+          "name": "Object Localization vs Whole-Image Classification",
+          "maps_to_cp": "IOT-RETL-L18",
+          "description": "Contrast identifying what an entire scene depicts against computing exactly where multiple target contours reside inside the same scene."
+        },
+        {
+          "id": "T05-02-IOT",
+          "name": "Bounding Box Spatial Coordinates",
+          "maps_to_cp": "IOT-RETL-L18",
+          "description": "Interpreting network outputs that deliver target prediction margins along with boundary coordinates (X-min, Y-min, height, width)."
+        },
+        {
+          "id": "T05-03-IOT",
+          "name": "Embedded Hardware Neural Runtimes",
+          "maps_to_cp": "IOT-RETL-L19",
+          "description": "Managing software environments optimized to execute hardware-accelerated matrix math directly on local computing boards."
+        },
+        {
+          "id": "T05-04-IOT",
+          "name": "Statistical Regression for Predictive Forecasting",
+          "maps_to_cp": "IOT-RETL-L20",
+          "description": "Fitting numerical curves over historic vibration or temperature trend data points to compute time-to-failure calculations."
+        },
+        {
+          "id": "T06-01-IOT",
+          "name": "Audio Data Compression and Ingestion Streaming",
+          "maps_to_cp": "IOT-CONS-L21",
+          "description": "Encoding raw microphone inputs into compact formats (like WAV/FLAC) for efficient, high-speed upstream transmission."
+        },
+        {
+          "id": "T06-02-IOT",
+          "name": "Automatic Speech Recognition (ASR) Decoders",
+          "maps_to_cp": "IOT-CONS-L21",
+          "description": "Processing audio signals through remote acoustic and language models to output matched alphanumeric text sentences."
+        },
+        {
+          "id": "T06-03-IOT",
+          "name": "Natural Language Understanding (NLU) Intent Classifiers",
+          "maps_to_cp": "IOT-CONS-L22",
+          "description": "Applying natural language processing parsing methods to identify the specific action request embedded within an arbitrary sentence string."
+        },
+        {
+          "id": "T06-04-IOT",
+          "name": "NLU Entity Extraction Pipelines",
+          "maps_to_cp": "IOT-CONS-L22",
+          "description": "Isolating keyword variables, names, values, or metrics from dynamic sentence structures to feed target application logic inputs."
+        },
+        {
+          "id": "T06-05-IOT",
+          "name": "Neural Text-to-Speech (TTS) Speech Synthesis",
+          "maps_to_cp": "IOT-CONS-L23",
+          "description": "Generating fluid human-sounding audio waveforms from plain system text strings using phoneme translation dictionaries."
+        },
+        {
+          "id": "T06-06-IOT",
+          "name": "Resource Dictionary Localization Architectures",
+          "maps_to_cp": "IOT-CONS-L24",
+          "description": "Decoupling hardcoded system prompt values into separate lookup string configurations organized by language code and territory standards."
+        }
+      ]
+    }
+  }
+}
