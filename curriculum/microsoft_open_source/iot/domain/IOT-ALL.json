@@ -1,7 +1,13 @@
 {
   "domain": {
     "graph_id": "D-IOT-GRAPH-V1",
-    "name": "Internet of Things Core Infrastructure Architecture"
+    "name": "Internet of Things Core Infrastructure Architecture",
+    "curriculum": "Microsoft IoT for Beginners (12-Week, 24-Lesson)",
+    "level": "Topics (Immutable Teaching Units)",
+    "source": [
+      "Microsoft Reactor / GitHub Open Source Curriculum"
+    ],
+    "subject": "IOT"
   },
 
   "topics": [

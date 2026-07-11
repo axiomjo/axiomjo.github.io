@@ -3,7 +3,14 @@
     "id": "D-MTH-003-SEQUENCES",
     "name": "Barisan, Deret, dan Matematika Keuangan",
     "subject": "MTH",
-    "version": "1.0"
+    "curriculum": "Kurikulum Merdeka Fase F",
+    "version": "1.0",
+    "level": "Topics (Immutable Teaching Units)",
+    "source": [
+      "BSKAP No. 046/H/KR/2025",
+      "Panduan Guru Matematika SMA Kelas XI & XII",
+      "Panduan Guru Matematika Tingkat Lanjut SMA Kelas XI & XII"
+    ]
   },
 
   "topics": [

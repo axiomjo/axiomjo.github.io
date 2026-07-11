@@ -1,0 +1,70 @@
+{
+  "curricula": [
+    {
+      "id": "english_cefr",
+      "name": "English Language (CEFR Framework)",
+      "description": "Complete English proficiency from A1 (Beginner) to C2 (Mastery) following CEFR standards",
+      "framework": "Common European Framework of Reference",
+      "targetAudience": "Non-native English speakers of all ages",
+      "totalEstimatedHours": 1200,
+      "subjects": [
+        "listening",
+        "speaking",
+        "reading",
+        "writing",
+        "grammar",
+        "vocabulary",
+        "pronunciation"
+      ],
+      "levels": ["A1", "A2", "B1", "B2", "C1", "C2"]
+    },
+    {
+      "id": "english_esl_kids",
+      "name": "English for Kids (Beginner Focus)",
+      "description": "Simplified English curriculum optimized for young learners, ages 5-12",
+      "framework": "Playful Progression",
+      "targetAudience": "Children learning English as a second language",
+      "totalEstimatedHours": 400,
+      "subjects": [
+        "listening",
+        "speaking",
+        "basic_reading",
+        "vocabulary",
+        "pronunciation"
+      ],
+      "levels": ["A1", "A2"]
+    },
+    {
+      "id": "english_business",
+      "name": "Business English",
+      "description": "Professional English for workplace communication, presentations, and negotiation",
+      "framework": "BULATS / TOEIC Focus",
+      "targetAudience": "Working professionals seeking to improve workplace English",
+      "totalEstimatedHours": 300,
+      "subjects": [
+        "listening",
+        "speaking",
+        "writing",
+        "professional_vocabulary",
+        "meetings_presentations"
+      ],
+      "levels": ["B1", "B2", "C1"]
+    },
+    {
+      "id": "english_exam_prep",
+      "name": "English Exam Preparation",
+      "description": "Targeted preparation for IELTS, TOEFL, Cambridge English exams",
+      "framework": "High-Stakes Exam Readiness",
+      "targetAudience": "Test-takers needing certification scores",
+      "totalEstimatedHours": 200,
+      "subjects": [
+        "exam_listening",
+        "exam_speaking",
+        "exam_reading",
+        "exam_writing",
+        "test_strategies"
+      ],
+      "levels": ["B1", "B2", "C1"]
+    }
+  ]
+}

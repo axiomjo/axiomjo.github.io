@@ -1,0 +1,154 @@
+{
+  "subjects": [
+    {
+      "id": "listening",
+      "name": "Listening Comprehension",
+      "description": "Develop receptive skills to understand spoken English at various speeds and contexts",
+      "icon": "👂",
+      "domains": [
+        "listening_foundations",
+        "listening_conversational",
+        "listening_advanced"
+      ]
+    },
+    {
+      "id": "speaking",
+      "name": "Speaking & Fluency",
+      "description": "Develop productive speaking skills from basic phrases to native-like articulation",
+      "icon": "🗣️",
+      "domains": [
+        "speaking_survival",
+        "speaking_conversational",
+        "speaking_fluent",
+        "speaking_native"
+      ]
+    },
+    {
+      "id": "reading",
+      "name": "Reading Comprehension",
+      "description": "Build reading proficiency from simple texts to complex literary and academic works",
+      "icon": "📖",
+      "domains": [
+        "reading_basic",
+        "reading_intermediate",
+        "reading_advanced",
+        "reading_mastery"
+      ]
+    },
+    {
+      "id": "writing",
+      "name": "Writing & Composition",
+      "description": "Master writing from simple sentences to sophisticated academic and creative writing",
+      "icon": "✍️",
+      "domains": [
+        "writing_basic",
+        "writing_paragraphs",
+        "writing_essays",
+        "writing_sophisticated"
+      ]
+    },
+    {
+      "id": "grammar",
+      "name": "Grammar & Structure",
+      "description": "Understand English grammatical rules and apply them accurately in context",
+      "icon": "📐",
+      "domains": [
+        "grammar_foundational",
+        "grammar_intermediate",
+        "grammar_advanced",
+        "grammar_mastery"
+      ]
+    },
+    {
+      "id": "vocabulary",
+      "name": "Vocabulary & Expressions",
+      "description": "Build vocabulary from survival words to specialized and nuanced vocabulary",
+      "icon": "📚",
+      "domains": [
+        "vocabulary_survival",
+        "vocabulary_active",
+        "vocabulary_advanced",
+        "vocabulary_mastery"
+      ]
+    },
+    {
+      "id": "pronunciation",
+      "name": "Pronunciation & Intonation",
+      "description": "Master English phonetics, stress patterns, and intonation for clear communication",
+      "icon": "🔊",
+      "domains": [
+        "phonetics_basics",
+        "pronunciation_clarity",
+        "intonation_patterns",
+        "connected_speech"
+      ]
+    },
+    {
+      "id": "professional_vocabulary",
+      "name": "Professional Vocabulary",
+      "description": "Learn workplace-specific terminology and business communication",
+      "icon": "💼",
+      "domains": [
+        "office_communication",
+        "industry_specific",
+        "corporate_culture"
+      ]
+    },
+    {
+      "id": "meetings_presentations",
+      "name": "Meetings & Presentations",
+      "description": "Master business communication in formal settings",
+      "icon": "🎤",
+      "domains": [
+        "presentation_skills",
+        "meeting_participation",
+        "negotiation"
+      ]
+    },
+    {
+      "id": "exam_listening",
+      "name": "Exam Listening (IELTS/TOEFL)",
+      "description": "Develop listening strategies and skills specific to standardized tests",
+      "icon": "🎧",
+      "domains": [
+        "test_listening_strategies"
+      ]
+    },
+    {
+      "id": "exam_speaking",
+      "name": "Exam Speaking (IELTS/TOEFL)",
+      "description": "Prepare speaking component for standardized English exams",
+      "icon": "🗣️",
+      "domains": [
+        "test_speaking_strategies"
+      ]
+    },
+    {
+      "id": "exam_reading",
+      "name": "Exam Reading (IELTS/TOEFL)",
+      "description": "Develop reading speed and comprehension for standardized tests",
+      "icon": "📖",
+      "domains": [
+        "test_reading_strategies"
+      ]
+    },
+    {
+      "id": "exam_writing",
+      "name": "Exam Writing (IELTS/TOEFL)",
+      "description": "Master essay writing and formal writing for standardized exams",
+      "icon": "✍️",
+      "domains": [
+        "test_writing_strategies"
+      ]
+    },
+    {
+      "id": "test_strategies",
+      "name": "Test-Taking Strategies",
+      "description": "Learn exam-specific strategies, time management, and test tactics",
+      "icon": "⏱️",
+      "domains": [
+        "exam_strategy_mastery"
+      ]
+    }
+  ]
+}

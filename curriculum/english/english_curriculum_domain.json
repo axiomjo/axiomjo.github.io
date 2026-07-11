@@ -1,0 +1,662 @@
+{
+  "domain": {
+    "id": "D-ENG-001-COMM",
+    "name": "English Language (Communicative Approach)",
+    "subject": "ENG",
+    "curriculum": "Communicative English A1-B2",
+    "version": "1.0",
+    "level": "Functional Proficiency Topics (Communicative Units)",
+    "description": "English language acquisition focusing on communicative competence and real-world interaction. Emphasizes listening and speaking for meaning, with grammar and vocabulary supporting communication.",
+    "methodology": "Communicative Language Teaching (CLT), comprehensible input, meaningful output",
+    "source": [
+      "CEFR (Common European Framework of Reference)",
+      "ACTFL Proficiency Guidelines",
+      "Communicative Language Teaching methodology"
+    ]
+  },
+
+  "topics": [
+    {
+      "id": "T-ENG-COMM-001",
+      "name": "Listening Recognition: Sounds & Greetings",
+      "level": "A1",
+      "description": "Recognize English sounds, alphabet, common greetings in listening context",
+      "prerequisites": [],
+      "estimatedHours": 12,
+      "communicativeGoal": "Understand basic greetings and identify speakers"
+    },
+
+    {
+      "id": "T-ENG-COMM-002",
+      "name": "Speaking: Basic Introductions",
+      "level": "A1",
+      "description": "Introduce self with name, respond to greetings, say goodbye",
+      "prerequisites": [
+        {
+          "id": "T-ENG-COMM-001",
+          "name": "Listening Recognition: Sounds & Greetings",
+          "type": "required",
+          "reason": "Learners must recognize pronunciation patterns before producing similar sounds"
+        }
+      ],
+      "estimatedHours": 8,
+      "communicativeGoal": "Greet people and introduce yourself"
+    },
+
+    {
+      "id": "T-ENG-COMM-003",
+      "name": "Vocabulary: Essential 100 Words",
+      "level": "A1",
+      "description": "High-frequency words in contexts: greetings, numbers, basic nouns, survival phrases",
+      "prerequisites": [
+        {
+          "id": "T-ENG-COMM-001",
+          "name": "Listening Recognition: Sounds & Greetings",
+          "type": "required",
+          "reason": "Must hear words in context before using them"
+        }
+      ],
+      "estimatedHours": 16,
+      "communicativeGoal": "Understand and use 100 most common English words"
+    },
+
+    {
+      "id": "T-ENG-COMM-004",
+      "name": "Listening: Simple Conversations (A1)",
+      "level": "A1",
+      "description": "Understand short exchanges about familiar topics (greetings, names, basic questions)",
+      "prerequisites": [
+        {
+          "id": "T-ENG-COMM-003",
+          "name": "Vocabulary: Essential 100 Words",
+          "type": "required",
+          "reason": "Recognize familiar words in conversational context"
+        }
+      ],
+      "estimatedHours": 12,
+      "communicativeGoal": "Follow and understand routine exchanges"
+    },
+
+    {
+      "id": "T-ENG-COMM-005",
+      "name": "Grammar in Context: Present Simple (be, have, do)",
+      "level": "A1",
+      "description": "Use 'I am', 'You are', 'He is' in real interactions; express possession and basic facts",
+      "prerequisites": [
+        {
+          "id": "T-ENG-COMM-002",
+          "name": "Speaking: Basic Introductions",
+          "type": "required",
+          "reason": "Learners use present simple of 'be' naturally in introductions; build from there"
+        },
+        {
+          "id": "T-ENG-COMM-003",
+          "name": "Vocabulary: Essential 100 Words",
+          "type": "required",
+          "reason": "Apply grammar to familiar vocabulary"
+        }
+      ],
+      "estimatedHours": 14,
+      "communicativeGoal": "Make statements about yourself and others"
+    },
+
+    {
+      "id": "T-ENG-COMM-006",
+      "name": "Speaking: Simple Questions & Answers (A1)",
+      "level": "A1",
+      "description": "Ask and answer basic questions: What is your name? Where are you from? How are you?",
+      "prerequisites": [
+        {
+          "id": "T-ENG-COMM-004",
+          "name": "Listening: Simple Conversations (A1)",
+          "type": "required",
+          "reason": "Recognize question patterns before asking them"
+        },
+        {
+          "id": "T-ENG-COMM-005",
+          "name": "Grammar in Context: Present Simple (be, have, do)",
+          "type": "required",
+          "reason": "Produce grammatical questions using present simple"
+        }
+      ],
+      "estimatedHours": 12,
+      "communicativeGoal": "Ask and answer common questions"
+    },
+
+    {
+      "id": "T-ENG-COMM-007",
+      "name": "Reading: Simple Texts & Captions",
+      "level": "A1",
+      "description": "Read and understand single sentences, labels, simple descriptions (20-50 words)",
+      "prerequisites": [
+        {
+          "id": "T-ENG-COMM-006",
+          "name": "Speaking: Simple Questions & Answers (A1)",
+          "type": "required",
+          "reason": "Recognize sentence patterns from speaking before reading them"
+        },
+        {
+          "id": "T-ENG-COMM-003",
+          "name": "Vocabulary: Essential 100 Words",
+          "type": "required",
+          "reason": "Recognize familiar words in written form"
+        }
+      ],
+      "estimatedHours": 10,
+      "communicativeGoal": "Read and understand simple written messages"
+    },
+
+    {
+      "id": "T-ENG-COMM-008",
+      "name": "Writing: Simple Sentences & Forms",
+      "level": "A1",
+      "description": "Write simple sentences about self; fill in personal information; write basic lists",
+      "prerequisites": [
+        {
+          "id": "T-ENG-COMM-007",
+          "name": "Reading: Simple Texts & Captions",
+          "type": "required",
+          "reason": "Must recognize written patterns before producing them"
+        },
+        {
+          "id": "T-ENG-COMM-006",
+          "name": "Speaking: Simple Questions & Answers (A1)",
+          "type": "required",
+          "reason": "Must speak patterns before writing them"
+        }
+      ],
+      "estimatedHours": 10,
+      "communicativeGoal": "Write basic sentences about yourself"
+    },
+
+    {
+      "id": "T-ENG-COMM-009",
+      "name": "Vocabulary: A2 Expansion (500 words)",
+      "level": "A2",
+      "description": "Add adjectives, common verbs, basic phrases for daily situations",
+      "prerequisites": [
+        {
+          "id": "T-ENG-COMM-003",
+          "name": "Vocabulary: Essential 100 Words",
+          "type": "required",
+          "reason": "Build on foundational vocabulary"
+        }
+      ],
+      "estimatedHours": 24,
+      "communicativeGoal": "Express more detailed ideas about daily life"
+    },
+
+    {
+      "id": "T-ENG-COMM-010",
+      "name": "Listening: Conversations About Daily Life (A2)",
+      "level": "A2",
+      "description": "Understand conversations about routines, preferences, past experiences, future plans",
+      "prerequisites": [
+        {
+          "id": "T-ENG-COMM-004",
+          "name": "Listening: Simple Conversations (A1)",
+          "type": "required",
+          "reason": "Build on basic listening comprehension with more complex topics"
+        },
+        {
+          "id": "T-ENG-COMM-009",
+          "name": "Vocabulary: A2 Expansion (500 words)",
+          "type": "required",
+          "reason": "Recognize expanded vocabulary in listening"
+        }
+      ],
+      "estimatedHours": 16,
+      "communicativeGoal": "Understand conversations about familiar situations"
+    },
+
+    {
+      "id": "T-ENG-COMM-011",
+      "name": "Grammar in Context: Past Tense (Simple & Continuous)",
+      "level": "A2",
+      "description": "Tell stories about past experiences using past simple and past continuous naturally in conversation",
+      "prerequisites": [
+        {
+          "id": "T-ENG-COMM-005",
+          "name": "Grammar in Context: Present Simple (be, have, do)",
+          "type": "required",
+          "reason": "Past tense builds on present tense understanding"
+        },
+        {
+          "id": "T-ENG-COMM-010",
+          "name": "Listening: Conversations About Daily Life (A2)",
+          "type": "required",
+          "reason": "Hear past tense in natural speech before producing it"
+        }
+      ],
+      "estimatedHours": 18,
+      "communicativeGoal": "Tell stories about past events"
+    },
+
+    {
+      "id": "T-ENG-COMM-012",
+      "name": "Speaking: Conversations About Experiences (A2)",
+      "level": "A2",
+      "description": "Talk about daily routines, past events, preferences, make simple plans; handle exchanges with repetition",
+      "prerequisites": [
+        {
+          "id": "T-ENG-COMM-006",
+          "name": "Speaking: Simple Questions & Answers (A1)",
+          "type": "required",
+          "reason": "Extend basic questioning to longer conversations"
+        },
+        {
+          "id": "T-ENG-COMM-011",
+          "name": "Grammar in Context: Past Tense (Simple & Continuous)",
+          "type": "required",
+          "reason": "Produce past tense narratives"
+        },
+        {
+          "id": "T-ENG-COMM-010",
+          "name": "Listening: Conversations About Daily Life (A2)",
+          "type": "required",
+          "reason": "Model conversations before producing similar speech"
+        }
+      ],
+      "estimatedHours": 20,
+      "communicativeGoal": "Have extended conversations about experiences"
+    },
+
+    {
+      "id": "T-ENG-COMM-013",
+      "name": "Reading: Texts About Familiar Topics (A2)",
+      "level": "A2",
+      "description": "Read short articles, personal letters, descriptions, simple narratives (100-200 words)",
+      "prerequisites": [
+        {
+          "id": "T-ENG-COMM-007",
+          "name": "Reading: Simple Texts & Captions",
+          "type": "required",
+          "reason": "Progress from sentences to paragraphs"
+        },
+        {
+          "id": "T-ENG-COMM-009",
+          "name": "Vocabulary: A2 Expansion (500 words)",
+          "type": "required",
+          "reason": "Recognize expanded vocabulary in texts"
+        },
+        {
+          "id": "T-ENG-COMM-011",
+          "name": "Grammar in Context: Past Tense (Simple & Continuous)",
+          "type": "required",
+          "reason": "Understand past tense in written narratives"
+        }
+      ],
+      "estimatedHours": 16,
+      "communicativeGoal": "Read and understand authentic materials"
+    },
+
+    {
+      "id": "T-ENG-COMM-014",
+      "name": "Writing: Paragraphs & Personal Narratives (A2)",
+      "level": "A2",
+      "description": "Write connected sentences; tell a story; write personal letters; describe experiences",
+      "prerequisites": [
+        {
+          "id": "T-ENG-COMM-008",
+          "name": "Writing: Simple Sentences & Forms",
+          "type": "required",
+          "reason": "Connect simple sentences into paragraphs"
+        },
+        {
+          "id": "T-ENG-COMM-012",
+          "name": "Speaking: Conversations About Experiences (A2)",
+          "type": "required",
+          "reason": "Speak narratives before writing them"
+        },
+        {
+          "id": "T-ENG-COMM-013",
+          "name": "Reading: Texts About Familiar Topics (A2)",
+          "type": "required",
+          "reason": "Read paragraphs before writing them"
+        }
+      ],
+      "estimatedHours": 16,
+      "communicativeGoal": "Write coherent short narratives"
+    },
+
+    {
+      "id": "T-ENG-COMM-015",
+      "name": "Vocabulary: B1 Active (1500 words)",
+      "level": "B1",
+      "description": "More varied vocabulary for opinions, explanations; synonyms; collocations",
+      "prerequisites": [
+        {
+          "id": "T-ENG-COMM-009",
+          "name": "Vocabulary: A2 Expansion (500 words)",
+          "type": "required",
+          "reason": "Build on intermediate vocabulary foundation"
+        }
+      ],
+      "estimatedHours": 32,
+      "communicativeGoal": "Express complex ideas and opinions"
+    },
+
+    {
+      "id": "T-ENG-COMM-016",
+      "name": "Listening: News, Stories & Extended Discourse (B1)",
+      "level": "B1",
+      "description": "Understand main points in longer spoken texts; follow narratives; catch general meaning",
+      "prerequisites": [
+        {
+          "id": "T-ENG-COMM-010",
+          "name": "Listening: Conversations About Daily Life (A2)",
+          "type": "required",
+          "reason": "Progress from conversations to extended discourse"
+        },
+        {
+          "id": "T-ENG-COMM-015",
+          "name": "Vocabulary: B1 Active (1500 words)",
+          "type": "required",
+          "reason": "Recognize expanded vocabulary in listening"
+        }
+      ],
+      "estimatedHours": 20,
+      "communicativeGoal": "Understand main points in extended speech"
+    },
+
+    {
+      "id": "T-ENG-COMM-017",
+      "name": "Grammar in Context: Present Perfect & Conditionals",
+      "level": "B1",
+      "description": "Use present perfect for recent experiences; if clauses for real situations; modal verbs for obligation/possibility",
+      "prerequisites": [
+        {
+          "id": "T-ENG-COMM-011",
+          "name": "Grammar in Context: Past Tense (Simple & Continuous)",
+          "type": "required",
+          "reason": "Present perfect builds on past tense understanding"
+        },
+        {
+          "id": "T-ENG-COMM-016",
+          "name": "Listening: News, Stories & Extended Discourse (B1)",
+          "type": "required",
+          "reason": "Hear these structures in natural speech"
+        }
+      ],
+      "estimatedHours": 20,
+      "communicativeGoal": "Discuss experiences and hypothetical situations"
+    },
+
+    {
+      "id": "T-ENG-COMM-018",
+      "name": "Speaking: Fluent Conversation & Opinion Sharing (B1)",
+      "level": "B1",
+      "description": "Speak spontaneously about opinions, explain choices, narrate sequences, handle minor gaps",
+      "prerequisites": [
+        {
+          "id": "T-ENG-COMM-012",
+          "name": "Speaking: Conversations About Experiences (A2)",
+          "type": "required",
+          "reason": "Build fluency on conversational foundation"
+        },
+        {
+          "id": "T-ENG-COMM-017",
+          "name": "Grammar in Context: Present Perfect & Conditionals",
+          "type": "required",
+          "reason": "Express more complex ideas with appropriate grammar"
+        },
+        {
+          "id": "T-ENG-COMM-016",
+          "name": "Listening: News, Stories & Extended Discourse (B1)",
+          "type": "required",
+          "reason": "Model varied speech patterns"
+        }
+      ],
+      "estimatedHours": 24,
+      "communicativeGoal": "Participate actively in discussions"
+    },
+
+    {
+      "id": "T-ENG-COMM-019",
+      "name": "Reading: Articles, Essays & Varied Texts (B1)",
+      "level": "B1",
+      "description": "Read news articles, blog posts, informal essays; understand main ideas and supporting details",
+      "prerequisites": [
+        {
+          "id": "T-ENG-COMM-013",
+          "name": "Reading: Texts About Familiar Topics (A2)",
+          "type": "required",
+          "reason": "Progress to more complex authentic texts"
+        },
+        {
+          "id": "T-ENG-COMM-015",
+          "name": "Vocabulary: B1 Active (1500 words)",
+          "type": "required",
+          "reason": "Recognize expanded vocabulary in texts"
+        },
+        {
+          "id": "T-ENG-COMM-017",
+          "name": "Grammar in Context: Present Perfect & Conditionals",
+          "type": "required",
+          "reason": "Understand complex grammar in reading"
+        }
+      ],
+      "estimatedHours": 20,
+      "communicativeGoal": "Read and understand authentic articles"
+    },
+
+    {
+      "id": "T-ENG-COMM-020",
+      "name": "Writing: Essays & Clear Arguments (B1)",
+      "level": "B1",
+      "description": "Write structured essays with introduction/body/conclusion; explain reasoning; link ideas clearly",
+      "prerequisites": [
+        {
+          "id": "T-ENG-COMM-014",
+          "name": "Writing: Paragraphs & Personal Narratives (A2)",
+          "type": "required",
+          "reason": "Build paragraphs into multi-paragraph essays"
+        },
+        {
+          "id": "T-ENG-COMM-018",
+          "name": "Speaking: Fluent Conversation & Opinion Sharing (B1)",
+          "type": "required",
+          "reason": "Organize thoughts in speech before writing"
+        },
+        {
+          "id": "T-ENG-COMM-019",
+          "name": "Reading: Articles, Essays & Varied Texts (B1)",
+          "type": "required",
+          "reason": "Read essay structure before writing it"
+        }
+      ],
+      "estimatedHours": 22,
+      "communicativeGoal": "Write clear, organized essays"
+    },
+
+    {
+      "id": "T-ENG-COMM-021",
+      "name": "Pronunciation & Fluency Refinement (B1)",
+      "level": "B1",
+      "description": "Clear stress and intonation; connected speech; repair misunderstandings; speak naturally",
+      "prerequisites": [
+        {
+          "id": "T-ENG-COMM-018",
+          "name": "Speaking: Fluent Conversation & Opinion Sharing (B1)",
+          "type": "required",
+          "reason": "Refine existing speaking skill for clarity and confidence"
+        }
+      ],
+      "estimatedHours": 16,
+      "communicativeGoal": "Speak with native-like pronunciation and fluency"
+    },
+
+    {
+      "id": "T-ENG-COMM-022",
+      "name": "Vocabulary: B2 Expansion (3000 words)",
+      "level": "B2",
+      "description": "Professional vocabulary; nuanced expressions; idioms; register variation",
+      "prerequisites": [
+        {
+          "id": "T-ENG-COMM-015",
+          "name": "Vocabulary: B1 Active (1500 words)",
+          "type": "required",
+          "reason": "Build on B1 foundation toward advanced vocabulary"
+        }
+      ],
+      "estimatedHours": 40,
+      "communicativeGoal": "Express nuanced ideas with sophisticated vocabulary"
+    },
+
+    {
+      "id": "T-ENG-COMM-023",
+      "name": "Listening: Complex Discourse & Nuance (B2)",
+      "level": "B2",
+      "description": "Understand arguments, subtle meanings, speaker attitudes; follow podcasts, lectures, documentaries",
+      "prerequisites": [
+        {
+          "id": "T-ENG-COMM-016",
+          "name": "Listening: News, Stories & Extended Discourse (B1)",
+          "type": "required",
+          "reason": "Progress to more complex and subtle listening"
+        },
+        {
+          "id": "T-ENG-COMM-022",
+          "name": "Vocabulary: B2 Expansion (3000 words)",
+          "type": "required",
+          "reason": "Recognize specialized vocabulary in discourse"
+        }
+      ],
+      "estimatedHours": 24,
+      "communicativeGoal": "Understand complex spoken texts"
+    },
+
+    {
+      "id": "T-ENG-COMM-024",
+      "name": "Grammar in Context: Passive Voice, Reported Speech, Relative Clauses (B2)",
+      "level": "B2",
+      "description": "Use passive constructions naturally; report what others said; use relative clauses to add information",
+      "prerequisites": [
+        {
+          "id": "T-ENG-COMM-017",
+          "name": "Grammar in Context: Present Perfect & Conditionals",
+          "type": "required",
+          "reason": "Build on intermediate grammar with advanced structures"
+        },
+        {
+          "id": "T-ENG-COMM-023",
+          "name": "Listening: Complex Discourse & Nuance (B2)",
+          "type": "required",
+          "reason": "Hear advanced structures in context"
+        }
+      ],
+      "estimatedHours": 22,
+      "communicativeGoal": "Use sophisticated grammatical structures naturally"
+    },
+
+    {
+      "id": "T-ENG-COMM-025",
+      "name": "Speaking: Confident Fluency & Persuasion (B2)",
+      "level": "B2",
+      "description": "Speak fluently without much hesitation; persuade others; handle complex discussions; adapt to audience",
+      "prerequisites": [
+        {
+          "id": "T-ENG-COMM-018",
+          "name": "Speaking: Fluent Conversation & Opinion Sharing (B1)",
+          "type": "required",
+          "reason": "Build on B1 fluency"
+        },
+        {
+          "id": "T-ENG-COMM-024",
+          "name": "Grammar in Context: Passive Voice, Reported Speech, Relative Clauses (B2)",
+          "type": "required",
+          "reason": "Use complex structures in spontaneous speech"
+        },
+        {
+          "id": "T-ENG-COMM-023",
+          "name": "Listening: Complex Discourse & Nuance (B2)",
+          "type": "required",
+          "reason": "Model advanced speech patterns"
+        }
+      ],
+      "estimatedHours": 28,
+      "communicativeGoal": "Speak persuasively and confidently"
+    },
+
+    {
+      "id": "T-ENG-COMM-026",
+      "name": "Reading: Literary & Academic Texts (B2)",
+      "level": "B2",
+      "description": "Read novels, academic articles, formal correspondence; understand implicit meanings and attitudes",
+      "prerequisites": [
+        {
+          "id": "T-ENG-COMM-019",
+          "name": "Reading: Articles, Essays & Varied Texts (B1)",
+          "type": "required",
+          "reason": "Progress to more literary and academic texts"
+        },
+        {
+          "id": "T-ENG-COMM-022",
+          "name": "Vocabulary: B2 Expansion (3000 words)",
+          "type": "required",
+          "reason": "Recognize advanced vocabulary in texts"
+        },
+        {
+          "id": "T-ENG-COMM-024",
+          "name": "Grammar in Context: Passive Voice, Reported Speech, Relative Clauses (B2)",
+          "type": "required",
+          "reason": "Understand complex grammar in literature"
+        }
+      ],
+      "estimatedHours": 26,
+      "communicativeGoal": "Read and analyze literary and academic materials"
+    },
+
+    {
+      "id": "T-ENG-COMM-027",
+      "name": "Writing: Formal & Persuasive Writing (B2)",
+      "level": "B2",
+      "description": "Write formal letters, reports, persuasive essays; use appropriate register; organize complex arguments",
+      "prerequisites": [
+        {
+          "id": "T-ENG-COMM-020",
+          "name": "Writing: Essays & Clear Arguments (B1)",
+          "type": "required",
+          "reason": "Build on essay writing with formal writing"
+        },
+        {
+          "id": "T-ENG-COMM-025",
+          "name": "Speaking: Confident Fluency & Persuasion (B2)",
+          "type": "required",
+          "reason": "Organize persuasive thoughts before writing"
+        },
+        {
+          "id": "T-ENG-COMM-026",
+          "name": "Reading: Literary & Academic Texts (B2)",
+          "type": "required",
+          "reason": "Read formal texts before writing them"
+        }
+      ],
+      "estimatedHours": 26,
+      "communicativeGoal": "Write formal and persuasive documents"
+    },
+
+    {
+      "id": "T-ENG-COMM-028",
+      "name": "Cultural Competence & Register Variation (B2)",
+      "level": "B2",
+      "description": "Understand cultural references; use formal/informal register appropriately; navigate social nuances",
+      "prerequisites": [
+        {
+          "id": "T-ENG-COMM-025",
+          "name": "Speaking: Confident Fluency & Persuasion (B2)",
+          "type": "required",
+          "reason": "Apply register awareness to spoken interaction"
+        },
+        {
+          "id": "T-ENG-COMM-026",
+          "name": "Reading: Literary & Academic Texts (B2)",
+          "type": "required",
+          "reason": "Recognize cultural and stylistic variation in texts"
+        }
+      ],
+      "estimatedHours": 14,
+      "communicativeGoal": "Communicate appropriately across cultural contexts"
+    }
+  ]
+}

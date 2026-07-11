@@ -12,7 +12,10 @@ window.start = async function () {
             "../curriculum/kurikulum_merdeka/matematika/domain/D-MTH-003-SEQUENCES.json",
 
         apaini:
-            "../curriculum/microsoft_open_source/iot/domain/IOT-ALL.json"
+            "../curriculum/microsoft_open_source/iot/domain/IOT-ALL.json",
+
+        english:
+            "../curriculum/english/english_curriculum_domain.json",
 
     };
 
